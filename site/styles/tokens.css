@@ -16,10 +16,10 @@
   --ink-muted: #8f95a3;
   --ink-inverse: #0b0c0f;
 
-  --accent: #e5a94c;
-  --accent-bright: #f0bc6b;
-  --accent-soft: rgba(229, 169, 76, 0.14);
-  --accent-border: rgba(229, 169, 76, 0.35);
+  --accent: #4d9cff;
+  --accent-bright: #7cb7ff;
+  --accent-soft: rgba(77, 156, 255, 0.14);
+  --accent-border: rgba(77, 156, 255, 0.38);
 
   --border: rgba(244, 241, 234, 0.1);
   --border-strong: rgba(244, 241, 234, 0.2);

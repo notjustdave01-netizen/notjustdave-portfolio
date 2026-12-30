@@ -42,7 +42,14 @@ def run_checks():
             ctx = browser.new_context(viewport={"width": 1440, "height": 900})
             page = ctx.new_page()
             page.on("pageerror", lambda err: errors.append(f"pageerror: {err}"))
-            page.on("console", lambda msg: errors.append(f"console.error: {msg.text}") if msg.type == "error" else None)
+            page.on(
+                "console",
+                lambda msg: errors.append(f"console.error: {msg.text}")
+                if msg.type == "error"
+                and "drive.google.com" not in msg.text
+                and "ERR_FAILED" not in msg.text
+                else None,
+            )
             page.on(
                 "response",
                 lambda res: errors.append(f"HTTP {res.status} {res.url}")

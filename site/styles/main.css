@@ -514,7 +514,7 @@ button {
 }
 
 .discipline-card.is-ai {
-  background: linear-gradient(155deg, rgba(229, 169, 76, 0.11), var(--bg-card) 60%);
+  background: linear-gradient(155deg, var(--accent-soft), var(--bg-card) 60%);
   border-color: var(--accent-border);
 }
 
