@@ -1,0 +1,1680 @@
+[
+  {
+    "id": "unicef-co-creation",
+    "title": "UNICEF — Co-creation & behaviour change",
+    "category": "UN & Development",
+    "description": "Facilitated co-creation of social and behaviour change communication content for UNICEF.",
+    "agency": "UNICEF",
+    "format": "Co-creation / SBCC",
+    "driveId": "1r97OodmTQ7IfdDQq4MgVBUJd8gMqdbG7",
+    "featured": true,
+    "url": "https://drive.google.com/file/d/1r97OodmTQ7IfdDQq4MgVBUJd8gMqdbG7/view",
+    "priorityGroup": 0,
+    "logos": [
+      {
+        "src": "assets/organisations/unicef.svg",
+        "alt": "UNICEF"
+      }
+    ],
+    "coverNumber": "01"
+  },
+  {
+    "id": "unicef-end-fgm",
+    "title": "UNICEF — End FGM",
+    "category": "UN & Development",
+    "description": "A campaign collection addressing female genital mutilation through social and behaviour change communication.",
+    "agency": "UNICEF",
+    "format": "Campaign / Film & radio",
+    "driveId": "1QbwXn4brAmmKH5A4Imecc-2NwCghpXmC",
+    "url": "https://drive.google.com/drive/folders/1--3nxy7UZTK_dyjZO9PrFqiSBIZ7oP8S",
+    "links": [
+      {
+        "title": "Campaign film",
+        "url": "https://drive.google.com/file/d/1QbwXn4brAmmKH5A4Imecc-2NwCghpXmC/view",
+        "driveId": "1QbwXn4brAmmKH5A4Imecc-2NwCghpXmC"
+      },
+      {
+        "title": "Campaign collection",
+        "url": "https://drive.google.com/drive/folders/1--3nxy7UZTK_dyjZO9PrFqiSBIZ7oP8S"
+      },
+      {
+        "title": "Audio & radio",
+        "url": "https://drive.google.com/drive/folders/1H5nHkrrykbR6qFad2hTfDZTp8lBiqF1e"
+      }
+    ],
+    "featured": true,
+    "priorityGroup": 0,
+    "logos": [
+      {
+        "src": "assets/organisations/unicef.svg",
+        "alt": "UNICEF"
+      }
+    ],
+    "coverNumber": "02"
+  },
+  {
+    "id": "iom",
+    "title": "IOM — Programme communications",
+    "category": "UN & Development",
+    "description": "United Nations IOM work from 2024–2025, organized in a collection of programme clusters.",
+    "agency": "IOM",
+    "format": "Programme collection / 2024–2025",
+    "url": "https://drive.google.com/drive/folders/1YCLSS5YE93_AnpH_8nJSv5VHaC8vHgif",
+    "featured": true,
+    "priorityGroup": 0,
+    "logos": [
+      {
+        "src": "assets/organisations/iom.png",
+        "alt": "IOM — UN Migration"
+      }
+    ],
+    "coverNumber": "03"
+  },
+  {
+    "id": "world-bank",
+    "title": "World Bank — ANRIN",
+    "category": "UN & Development",
+    "description": "Video content for the World Bank / ANRIN project.",
+    "agency": "WORLD BANK",
+    "format": "Development film",
+    "driveId": "1T1XpsIiF8pAxv6bMjS7VnLXj_gOfQqhb",
+    "featured": true,
+    "url": "https://drive.google.com/file/d/1T1XpsIiF8pAxv6bMjS7VnLXj_gOfQqhb/view",
+    "priorityGroup": 0,
+    "logos": [
+      {
+        "src": "assets/organisations/world-bank.svg",
+        "alt": "World Bank"
+      }
+    ],
+    "coverNumber": "04"
+  },
+  {
+    "id": "ecowas",
+    "title": "ECOWAS–EU — Peace & security",
+    "category": "UN & Development",
+    "description": "A documentary collection covering the ECOWAS–EU PSS programme, including The Gambia and The Journey So Far.",
+    "agency": "ECOWAS–EU",
+    "format": "Documentary collection",
+    "driveId": "16w24THxyIiVr9e0ImZcayU6gDvtlqG5S",
+    "links": [
+      {
+        "title": "The Journey So Far",
+        "url": "https://drive.google.com/file/d/16w24THxyIiVr9e0ImZcayU6gDvtlqG5S/view",
+        "driveId": "16w24THxyIiVr9e0ImZcayU6gDvtlqG5S"
+      },
+      {
+        "title": "The Gambia — documentary",
+        "url": "https://drive.google.com/file/d/1_iWiS4QB2rLc8U09TzFbahPt80TlAasP/view",
+        "driveId": "1_iWiS4QB2rLc8U09TzFbahPt80TlAasP"
+      },
+      {
+        "title": "The Gambia — short film",
+        "url": "https://drive.google.com/file/d/1uV9sr7nizq2VAn-9VYuwwHoBvcPXqLUT/view",
+        "driveId": "1uV9sr7nizq2VAn-9VYuwwHoBvcPXqLUT"
+      }
+    ],
+    "featured": true,
+    "url": "https://drive.google.com/file/d/16w24THxyIiVr9e0ImZcayU6gDvtlqG5S/view",
+    "priorityGroup": 0,
+    "logos": [
+      {
+        "src": "assets/organisations/ecowas.png",
+        "alt": "ECOWAS"
+      },
+      {
+        "src": "assets/organisations/eu.svg",
+        "alt": "European Union"
+      }
+    ],
+    "coverNumber": "05"
+  },
+  {
+    "id": "msi",
+    "title": "MSI Reproductive Choices — Workplace campaigns",
+    "category": "UN & Development",
+    "description": "Behaviour change campaigns addressing anti-fraud and bribery, and dignity at work.",
+    "agency": "MSI",
+    "format": "Behaviour change / Two campaigns",
+    "unavailable": true,
+    "links": [
+      {
+        "title": "Anti-fraud & bribery — original link",
+        "url": "https://drive.google.com/file/d/18TjROlkjpWz3SuCoNupveLZ1_LAW5viR/view"
+      },
+      {
+        "title": "Dignity at work — original link",
+        "url": "https://drive.google.com/file/d/1ZyfsWgtNTjYhDyGGoo4XQrX1nmYbLn_9/view"
+      }
+    ],
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "06"
+  },
+  {
+    "id": "iom-education",
+    "title": "IOM & Edo State — Education programme",
+    "category": "UN & Development",
+    "description": "Education programme video work listed in the previous-experience portfolio.",
+    "agency": "IOM",
+    "format": "Education / Programme films",
+    "unavailable": true,
+    "links": [
+      {
+        "title": "Education programme — original link 1",
+        "url": "https://drive.google.com/file/d/11uAU2MxTevCmHqcFhm1_eiNRmBUNXOul/view"
+      },
+      {
+        "title": "Education programme — original link 2",
+        "url": "https://drive.google.com/file/d/1_1__yzkxu-1tvLg9oF0HobtWgMBJ6q3h/view"
+      }
+    ],
+    "priorityGroup": 0,
+    "featured": true,
+    "logos": [
+      {
+        "src": "assets/organisations/iom.png",
+        "alt": "IOM — UN Migration"
+      }
+    ],
+    "coverNumber": "07"
+  },
+  {
+    "id": "1U8uevZIcjVn6qh7KskoejoG2TKJTeYNf",
+    "title": "I Am Nigerian",
+    "category": "Film & Video",
+    "description": "A two-minute film from the selected video collection.",
+    "agency": "I AM NIGERIAN",
+    "format": "Film / Video",
+    "driveId": "1U8uevZIcjVn6qh7KskoejoG2TKJTeYNf",
+    "url": "https://drive.google.com/file/d/1U8uevZIcjVn6qh7KskoejoG2TKJTeYNf/view",
+    "priorityGroup": 1,
+    "coverNumber": "08"
+  },
+  {
+    "id": "1pesrAYF0cEODuo4tP1WbV7tI0z5ibBgJ",
+    "title": "Administration of Muhammadu Buhari",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Administration of Muhammadu Buhari",
+    "format": "Film / Video",
+    "driveId": "1pesrAYF0cEODuo4tP1WbV7tI0z5ibBgJ",
+    "url": "https://drive.google.com/file/d/1pesrAYF0cEODuo4tP1WbV7tI0z5ibBgJ/view",
+    "priorityGroup": 1,
+    "coverNumber": "09"
+  },
+  {
+    "id": "1AKr9t1nsYdCRgnJHFlTPPnyZK1y1VSKw",
+    "title": "Jesus House Chicago",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Jesus House Chicago",
+    "format": "Film / Video",
+    "driveId": "1AKr9t1nsYdCRgnJHFlTPPnyZK1y1VSKw",
+    "url": "https://drive.google.com/file/d/1AKr9t1nsYdCRgnJHFlTPPnyZK1y1VSKw/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "10"
+  },
+  {
+    "id": "1tn-jlG5aBZ2kB5O5DH-8pReTp358ZJ8p",
+    "title": "Bootcamp Hl",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Bootcamp Hl",
+    "format": "Film / Video",
+    "driveId": "1tn-jlG5aBZ2kB5O5DH-8pReTp358ZJ8p",
+    "url": "https://drive.google.com/file/d/1tn-jlG5aBZ2kB5O5DH-8pReTp358ZJ8p/view",
+    "priorityGroup": 1,
+    "coverNumber": "11"
+  },
+  {
+    "id": "11U8G-4LxRHzh1YUKOzZ_piJgjyag4Xiz",
+    "title": "End Hunger Promo (Updated)",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "End Hunger Promo (Updated)",
+    "format": "Film / Video",
+    "driveId": "11U8G-4LxRHzh1YUKOzZ_piJgjyag4Xiz",
+    "url": "https://drive.google.com/file/d/11U8G-4LxRHzh1YUKOzZ_piJgjyag4Xiz/view",
+    "priorityGroup": 1,
+    "coverNumber": "12"
+  },
+  {
+    "id": "1Q14SWp7pJ8BIR_pgG_ioAlB1oEEnFV-J",
+    "title": "UNFPA Nigeria — Livelihoods",
+    "category": "UN & Development",
+    "description": "A livelihood documentary for UNFPA Nigeria.",
+    "agency": "UNFPA",
+    "format": "Film / Video",
+    "driveId": "1Q14SWp7pJ8BIR_pgG_ioAlB1oEEnFV-J",
+    "image": "assets/unfpa.webp",
+    "featured": true,
+    "previewNote": "If the player is unavailable, use the original link or request a viewing copy.",
+    "url": "https://drive.google.com/file/d/1Q14SWp7pJ8BIR_pgG_ioAlB1oEEnFV-J/view",
+    "priorityGroup": 0,
+    "coverNumber": "13"
+  },
+  {
+    "id": "11l0cltiRGkfx9jIXQVOopMZKNVrNH4ke",
+    "title": "Tasty Tom — Kaduna & Kano",
+    "category": "Film & Video",
+    "description": "Brand video work from Kaduna and Kano.",
+    "agency": "TASTY TOM",
+    "format": "Film / Video",
+    "driveId": "11l0cltiRGkfx9jIXQVOopMZKNVrNH4ke",
+    "url": "https://drive.google.com/file/d/11l0cltiRGkfx9jIXQVOopMZKNVrNH4ke/view",
+    "priorityGroup": 1,
+    "coverNumber": "14"
+  },
+  {
+    "id": "1ApoFkVegqy3HmQMjZhDjozk11pm50xzm",
+    "title": "SCIDAR — NNRISP documentary",
+    "category": "UN & Development",
+    "description": "Programme documentary work for SCIDAR NNRISP.",
+    "agency": "SCIDAR",
+    "format": "Film / Video",
+    "driveId": "1ApoFkVegqy3HmQMjZhDjozk11pm50xzm",
+    "url": "https://drive.google.com/file/d/1ApoFkVegqy3HmQMjZhDjozk11pm50xzm/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "15"
+  },
+  {
+    "id": "1FWoWJZ8ETQgO5dCJUGjKZQn-EVq9ChoD",
+    "title": "LightEd — Sharja Award documentary",
+    "category": "UN & Development",
+    "description": "A documentary from the LightEd project collection.",
+    "agency": "LIGHTED",
+    "format": "Film / Video",
+    "driveId": "1FWoWJZ8ETQgO5dCJUGjKZQn-EVq9ChoD",
+    "url": "https://drive.google.com/file/d/1FWoWJZ8ETQgO5dCJUGjKZQn-EVq9ChoD/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "16"
+  },
+  {
+    "id": "1EE9moyEXCbyDnC0lQXvrmnKheY7cjSe-",
+    "title": "The DIF approach — Systems change",
+    "category": "UN & Development",
+    "description": "A film exploring the impact of the DIF approach on systems change.",
+    "agency": "DIF",
+    "format": "Film / Video",
+    "driveId": "1EE9moyEXCbyDnC0lQXvrmnKheY7cjSe-",
+    "url": "https://drive.google.com/file/d/1EE9moyEXCbyDnC0lQXvrmnKheY7cjSe-/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "17"
+  },
+  {
+    "id": "1ZGI6ktPAqRhgvZGjVFVywlDGtfbI1yNc",
+    "title": "Based Outreach Makurdi (Horizontal)",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Based Outreach Makurdi (Horizontal)",
+    "format": "Film / Video",
+    "driveId": "1ZGI6ktPAqRhgvZGjVFVywlDGtfbI1yNc",
+    "url": "https://drive.google.com/file/d/1ZGI6ktPAqRhgvZGjVFVywlDGtfbI1yNc/view",
+    "priorityGroup": 1,
+    "coverNumber": "18"
+  },
+  {
+    "id": "1NcLvSC7L3ZcqRdCQObygpvpVjssbpXgc",
+    "title": "Based Outreach Maiduguri (Horizontal)",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Based Outreach Maiduguri (Horizontal)",
+    "format": "Film / Video",
+    "driveId": "1NcLvSC7L3ZcqRdCQObygpvpVjssbpXgc",
+    "url": "https://drive.google.com/file/d/1NcLvSC7L3ZcqRdCQObygpvpVjssbpXgc/view",
+    "priorityGroup": 1,
+    "coverNumber": "19"
+  },
+  {
+    "id": "1bdqPgdr59RW5trrJ7GMI9tnUiaESeiIG",
+    "title": "FlexiSAF — Back2School, Back2Life",
+    "category": "UN & Development",
+    "description": "A documentary centred on the Back2School, Back2Life programme.",
+    "agency": "FLEXISAF",
+    "format": "Film / Video",
+    "driveId": "1bdqPgdr59RW5trrJ7GMI9tnUiaESeiIG",
+    "url": "https://drive.google.com/file/d/1bdqPgdr59RW5trrJ7GMI9tnUiaESeiIG/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "20"
+  },
+  {
+    "id": "1-UEVXSX3m73TBA_j9K6yJRt6HcSV-wYJ",
+    "title": "Hrda Second Semester Progamme Documentary Video",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Hrda Second Semester Progamme Documentary Video",
+    "format": "Film / Video",
+    "driveId": "1-UEVXSX3m73TBA_j9K6yJRt6HcSV-wYJ",
+    "url": "https://drive.google.com/file/d/1-UEVXSX3m73TBA_j9K6yJRt6HcSV-wYJ/view",
+    "priorityGroup": 1,
+    "coverNumber": "21"
+  },
+  {
+    "id": "1Rfyj6vz6xaZsgJaGL_QC7yWIDcThgenL",
+    "title": "AfDB Nigeria — Building commissioning",
+    "category": "UN & Development",
+    "description": "Event film from the AfDB Nigeria building commissioning.",
+    "agency": "AfDB",
+    "format": "Film / Video",
+    "driveId": "1Rfyj6vz6xaZsgJaGL_QC7yWIDcThgenL",
+    "url": "https://drive.google.com/file/d/1Rfyj6vz6xaZsgJaGL_QC7yWIDcThgenL/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "22"
+  },
+  {
+    "id": "1tyPQyF3vKmxpjkYZbGVgWJNOLNTQdX9Y",
+    "title": "Mount 8 Enterprise",
+    "category": "Film & Video",
+    "description": "Enterprise video production.",
+    "agency": "MOUNT 8",
+    "format": "Film / Video",
+    "driveId": "1tyPQyF3vKmxpjkYZbGVgWJNOLNTQdX9Y",
+    "url": "https://drive.google.com/file/d/1tyPQyF3vKmxpjkYZbGVgWJNOLNTQdX9Y/view",
+    "priorityGroup": 1,
+    "coverNumber": "23"
+  },
+  {
+    "id": "1AUBeRHUIMod3j0BTcA0hUbPrl9X_78kC",
+    "title": "City Mart",
+    "category": "Film & Video",
+    "description": "Short-form brand video.",
+    "agency": "CITY MART",
+    "format": "Film / Video",
+    "driveId": "1AUBeRHUIMod3j0BTcA0hUbPrl9X_78kC",
+    "url": "https://drive.google.com/file/d/1AUBeRHUIMod3j0BTcA0hUbPrl9X_78kC/view",
+    "priorityGroup": 1,
+    "coverNumber": "24"
+  },
+  {
+    "id": "1xFpOFk6vAAQTQYUVY4lhW0z-CGFy2q90",
+    "title": "Wella Engage Final",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Wella Engage Final",
+    "format": "Film / Video",
+    "driveId": "1xFpOFk6vAAQTQYUVY4lhW0z-CGFy2q90",
+    "url": "https://drive.google.com/file/d/1xFpOFk6vAAQTQYUVY4lhW0z-CGFy2q90/view",
+    "priorityGroup": 1,
+    "coverNumber": "25"
+  },
+  {
+    "id": "1oi6SeE4IumwohlE2GcXRagaA-mOhu-wU",
+    "title": "Lessons from my daughter pt 2 short",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Lessons from my daughter pt 2 short",
+    "format": "Film / Video",
+    "driveId": "1oi6SeE4IumwohlE2GcXRagaA-mOhu-wU",
+    "url": "https://drive.google.com/file/d/1oi6SeE4IumwohlE2GcXRagaA-mOhu-wU/view",
+    "priorityGroup": 1,
+    "coverNumber": "26"
+  },
+  {
+    "id": "1Uym2g6HT_cUSqs_6Gu_GeQQEfkf6vxl7",
+    "title": "neutratech abuja",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "neutratech abuja",
+    "format": "Film / Video",
+    "driveId": "1Uym2g6HT_cUSqs_6Gu_GeQQEfkf6vxl7",
+    "url": "https://drive.google.com/file/d/1Uym2g6HT_cUSqs_6Gu_GeQQEfkf6vxl7/view",
+    "priorityGroup": 1,
+    "coverNumber": "27"
+  },
+  {
+    "id": "17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t",
+    "title": "SID-US — Annual dinner",
+    "category": "Film & Video",
+    "description": "Event highlights from the 2024 annual dinner.",
+    "agency": "SID-US",
+    "format": "Film / Video",
+    "driveId": "17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t",
+    "url": "https://drive.google.com/file/d/17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "28"
+  },
+  {
+    "id": "18GW6rtcocOgkILNE933IcQ5mCZQKxEQv",
+    "title": "TEAM GOOD HEALTH _ WELL BEING (R4i 6.0) PITCH",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "TEAM GOOD HEALTH _ WELL BEING (R4i 6.0) PITCH",
+    "format": "Film / Video",
+    "driveId": "18GW6rtcocOgkILNE933IcQ5mCZQKxEQv",
+    "url": "https://drive.google.com/file/d/18GW6rtcocOgkILNE933IcQ5mCZQKxEQv/view",
+    "priorityGroup": 1,
+    "coverNumber": "29"
+  },
+  {
+    "id": "1HXsnLY6VaNRZ9dynjeUaZn5D4-bWJ-O4",
+    "title": "Innov8Tor Spotlight_ Adedayo Sodiq",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Innov8Tor Spotlight_ Adedayo Sodiq",
+    "format": "Film / Video",
+    "driveId": "1HXsnLY6VaNRZ9dynjeUaZn5D4-bWJ-O4",
+    "url": "https://drive.google.com/file/d/1HXsnLY6VaNRZ9dynjeUaZn5D4-bWJ-O4/view",
+    "priorityGroup": 1,
+    "coverNumber": "30"
+  },
+  {
+    "id": "1IsrTeKP4s1uTFuwaOLd-5mSgM_Sib5Pl",
+    "title": "TETFAIR — The showcase recap",
+    "category": "Film & Video",
+    "description": "Highlights from the TETFAIR showcase.",
+    "agency": "TETFAIR",
+    "format": "Film / Video",
+    "driveId": "1IsrTeKP4s1uTFuwaOLd-5mSgM_Sib5Pl",
+    "url": "https://drive.google.com/file/d/1IsrTeKP4s1uTFuwaOLd-5mSgM_Sib5Pl/view",
+    "priorityGroup": 1,
+    "coverNumber": "31"
+  },
+  {
+    "id": "1ylr60BSrytvEsMJdAW7kk762K94QtBgy",
+    "title": "TETFAIR 2026 Application Summary",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "TETFAIR 2026 Application Summary",
+    "format": "Film / Video",
+    "driveId": "1ylr60BSrytvEsMJdAW7kk762K94QtBgy",
+    "url": "https://drive.google.com/file/d/1ylr60BSrytvEsMJdAW7kk762K94QtBgy/view",
+    "priorityGroup": 1,
+    "coverNumber": "32"
+  },
+  {
+    "id": "1-1N2KlIYqX8yRvu2mLPhCJaMFqkhMgRG",
+    "title": "Innov8 — Simulation lab",
+    "category": "Film & Video",
+    "description": "A look inside the Innov8 Simulation Lab.",
+    "agency": "INNOV8",
+    "format": "Film / Video",
+    "driveId": "1-1N2KlIYqX8yRvu2mLPhCJaMFqkhMgRG",
+    "url": "https://drive.google.com/file/d/1-1N2KlIYqX8yRvu2mLPhCJaMFqkhMgRG/view",
+    "priorityGroup": 1,
+    "coverNumber": "33"
+  },
+  {
+    "id": "1CQJCb7gCrzZLnoplJofa3dXgGLCVHSWe",
+    "title": "Women Pioneering Intellectual Property_ Recycling_ and Innovation",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "Women Pioneering Intellectual Property_ Recycling_ and Innovation",
+    "format": "Film / Video",
+    "driveId": "1CQJCb7gCrzZLnoplJofa3dXgGLCVHSWe",
+    "url": "https://drive.google.com/file/d/1CQJCb7gCrzZLnoplJofa3dXgGLCVHSWe/view",
+    "priorityGroup": 1,
+    "coverNumber": "34"
+  },
+  {
+    "id": "13l3JaB_qF9Thp_ZKsZ86btbtZvIPRWOf",
+    "title": "WOMEN AND INTELLECTUAL PROPERTY_ _Accelerating Innovation and Creativity_",
+    "category": "Film & Video",
+    "description": "",
+    "agency": "WOMEN AND INTELLECTUAL PROPERTY_ _Accelerating Innovation and Creativity_",
+    "format": "Film / Video",
+    "driveId": "13l3JaB_qF9Thp_ZKsZ86btbtZvIPRWOf",
+    "url": "https://drive.google.com/file/d/13l3JaB_qF9Thp_ZKsZ86btbtZvIPRWOf/view",
+    "priorityGroup": 1,
+    "coverNumber": "35"
+  },
+  {
+    "id": "1-HsZtztSilgm6_NK7ThQj0h7MJrWocil",
+    "title": "SPRiNG — GESI report",
+    "category": "UN & Development",
+    "description": "Gender equality and social inclusion report video.",
+    "agency": "SPRiNG",
+    "format": "Film / Video",
+    "driveId": "1-HsZtztSilgm6_NK7ThQj0h7MJrWocil",
+    "url": "https://drive.google.com/file/d/1-HsZtztSilgm6_NK7ThQj0h7MJrWocil/view",
+    "priorityGroup": 0,
+    "featured": true,
+    "coverNumber": "36"
+  },
+  {
+    "id": "1Zbpn48ZEy37hz3x0jciDbhVND8yx1kAL",
+    "title": "NACETEM — G-STIC",
+    "category": "Film & Video",
+    "description": "A one-minute event film.",
+    "agency": "NACETEM",
+    "format": "Film / Video",
+    "driveId": "1Zbpn48ZEy37hz3x0jciDbhVND8yx1kAL",
+    "url": "https://drive.google.com/file/d/1Zbpn48ZEy37hz3x0jciDbhVND8yx1kAL/view",
+    "priorityGroup": 1,
+    "coverNumber": "37"
+  },
+  {
+    "id": "video-collection",
+    "title": "Additional video work",
+    "category": "Film & Video",
+    "description": "More work from the original portfolio collection.",
+    "format": "Video collection",
+    "agency": "THE ARCHIVE",
+    "links": [
+      {
+        "title": "IMG_1050.MP4",
+        "url": "https://drive.google.com/file/d/1ozarPvbhSBH68G0hafpdqsQ-1ObsBXuw/view",
+        "driveId": "1ozarPvbhSBH68G0hafpdqsQ-1ObsBXuw"
+      },
+      {
+        "title": "VID-20240207-WA0010.mp4",
+        "url": "https://drive.google.com/file/d/1y7ys9IglZ-7UbDKXX_nh04WEDqYYTg72/view",
+        "driveId": "1y7ys9IglZ-7UbDKXX_nh04WEDqYYTg72"
+      },
+      {
+        "title": "VID-20240406-WA0043.mp4",
+        "url": "https://drive.google.com/file/d/1cpCbrAE2jyLhQG4J5QoZ5GC4ydm21-59/view",
+        "driveId": "1cpCbrAE2jyLhQG4J5QoZ5GC4ydm21-59"
+      },
+      {
+        "title": "VID-20240408-WA0002.mp4",
+        "url": "https://drive.google.com/file/d/1HAvBKRH5vnnqZhZ04ha3OoGXxyygezpi/view",
+        "driveId": "1HAvBKRH5vnnqZhZ04ha3OoGXxyygezpi"
+      },
+      {
+        "title": "VID-20240424-WA0004.mp4",
+        "url": "https://drive.google.com/file/d/1XQThi6bRrZSahTjl2ijaZM2DFHWFi-NV/view",
+        "driveId": "1XQThi6bRrZSahTjl2ijaZM2DFHWFi-NV"
+      },
+      {
+        "title": "VID-20240427-WA0013.mp4",
+        "url": "https://drive.google.com/file/d/1rvWjI6gqEpWMrY26HG0FGvWo0RVOEmOi/view",
+        "driveId": "1rvWjI6gqEpWMrY26HG0FGvWo0RVOEmOi"
+      },
+      {
+        "title": "VID-20240507-WA0000.mp4",
+        "url": "https://drive.google.com/file/d/1X5aBgBAl9eOVMU22tCKYWGewjcSM9CzU/view",
+        "driveId": "1X5aBgBAl9eOVMU22tCKYWGewjcSM9CzU"
+      },
+      {
+        "title": "VID-20240518-WA0031.mp4",
+        "url": "https://drive.google.com/file/d/1FdJ75ct_4zjbp44EYkzOPl727Ecpe2Xf/view",
+        "driveId": "1FdJ75ct_4zjbp44EYkzOPl727Ecpe2Xf"
+      },
+      {
+        "title": "VID-20240518-WA0032.mp4",
+        "url": "https://drive.google.com/file/d/1gvqeRfybMJSBLEKPraExEDuJOg6QVTSj/view",
+        "driveId": "1gvqeRfybMJSBLEKPraExEDuJOg6QVTSj"
+      },
+      {
+        "title": "VID-20240529-WA0000.mp4",
+        "url": "https://drive.google.com/file/d/15Z3h_n6h1o0BUJubGIR9uD5d-gulU0nC/view",
+        "driveId": "15Z3h_n6h1o0BUJubGIR9uD5d-gulU0nC"
+      },
+      {
+        "title": "VID-20240426-WA0028.mp4",
+        "url": "https://drive.google.com/file/d/10_tTnbDvAX_IwTZIwmiLY_ZNTo2Ahzsd/view",
+        "driveId": "10_tTnbDvAX_IwTZIwmiLY_ZNTo2Ahzsd"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "38"
+  },
+  {
+    "id": "1a2bNHJEu8t_fRxnSyhbOrFjYM7P8naTn",
+    "title": "Opener SFX",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Opener SFX",
+    "format": "Motion graphics",
+    "driveId": "1a2bNHJEu8t_fRxnSyhbOrFjYM7P8naTn",
+    "url": "https://drive.google.com/file/d/1a2bNHJEu8t_fRxnSyhbOrFjYM7P8naTn/view",
+    "priorityGroup": 1,
+    "coverNumber": "39"
+  },
+  {
+    "id": "19SDaoMU0Chor2bTE6CwYHbd6bYRqJkBT",
+    "title": "QShop — Reel ending",
+    "category": "Motion & Animation",
+    "description": "A motion identity for QShop reels.",
+    "agency": "QSHOP",
+    "format": "Motion graphics",
+    "driveId": "19SDaoMU0Chor2bTE6CwYHbd6bYRqJkBT",
+    "url": "https://drive.google.com/file/d/19SDaoMU0Chor2bTE6CwYHbd6bYRqJkBT/view",
+    "priorityGroup": 1,
+    "coverNumber": "40"
+  },
+  {
+    "id": "1dbOuske6tbceuPpkzOsSTQ99ODc_W09l",
+    "title": "AI Animated Video for Political Campaign",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "AI Animated Video for Political Campaign",
+    "format": "Motion graphics",
+    "driveId": "1dbOuske6tbceuPpkzOsSTQ99ODc_W09l",
+    "url": "https://drive.google.com/file/d/1dbOuske6tbceuPpkzOsSTQ99ODc_W09l/view",
+    "priorityGroup": 1,
+    "coverNumber": "41"
+  },
+  {
+    "id": "1MsZqFYIXwHS3QCUM1vRN-e2tZ02hi6Oc",
+    "title": "Hiking Final1",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Hiking Final1",
+    "format": "Motion graphics",
+    "driveId": "1MsZqFYIXwHS3QCUM1vRN-e2tZ02hi6Oc",
+    "url": "https://drive.google.com/file/d/1MsZqFYIXwHS3QCUM1vRN-e2tZ02hi6Oc/view",
+    "priorityGroup": 1,
+    "coverNumber": "42"
+  },
+  {
+    "id": "1Wwuh8hZxDKJerSF-5n5DxeagHnqcnkfc",
+    "title": "Service Reel",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Service Reel",
+    "format": "Motion graphics",
+    "driveId": "1Wwuh8hZxDKJerSF-5n5DxeagHnqcnkfc",
+    "url": "https://drive.google.com/file/d/1Wwuh8hZxDKJerSF-5n5DxeagHnqcnkfc/view",
+    "priorityGroup": 1,
+    "coverNumber": "43"
+  },
+  {
+    "id": "1Vt5ydWh-0I1QGWYbnuS4CCtqXe8zirvQ",
+    "title": "December 2024 Creative",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "December 2024 Creative",
+    "format": "Motion graphics",
+    "driveId": "1Vt5ydWh-0I1QGWYbnuS4CCtqXe8zirvQ",
+    "url": "https://drive.google.com/file/d/1Vt5ydWh-0I1QGWYbnuS4CCtqXe8zirvQ/view",
+    "priorityGroup": 1,
+    "coverNumber": "44"
+  },
+  {
+    "id": "1zZGijB81T4zJBXVGJnuSQMtcSepDfeB9",
+    "title": "Introducing_1",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Introducing_1",
+    "format": "Motion graphics",
+    "driveId": "1zZGijB81T4zJBXVGJnuSQMtcSepDfeB9",
+    "url": "https://drive.google.com/file/d/1zZGijB81T4zJBXVGJnuSQMtcSepDfeB9/view",
+    "priorityGroup": 1,
+    "coverNumber": "45"
+  },
+  {
+    "id": "1sl8q8IPtSyBqSZzK891NOUNZrrdNUxol",
+    "title": "ADS Video",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "ADS Video",
+    "format": "Motion graphics",
+    "driveId": "1sl8q8IPtSyBqSZzK891NOUNZrrdNUxol",
+    "url": "https://drive.google.com/file/d/1sl8q8IPtSyBqSZzK891NOUNZrrdNUxol/view",
+    "priorityGroup": 1,
+    "coverNumber": "46"
+  },
+  {
+    "id": "1kn2WueZ28FVruMwExNTdx7ZgdfpjZ1Uw",
+    "title": "First Icon — Logo opener",
+    "category": "Motion & Animation",
+    "description": "An animated brand opener.",
+    "agency": "FIRST ICON",
+    "format": "Motion graphics",
+    "driveId": "1kn2WueZ28FVruMwExNTdx7ZgdfpjZ1Uw",
+    "url": "https://drive.google.com/file/d/1kn2WueZ28FVruMwExNTdx7ZgdfpjZ1Uw/view",
+    "priorityGroup": 1,
+    "coverNumber": "47"
+  },
+  {
+    "id": "1_80-tLJdLlO6auANg1UQYZCOpZ5rEwOJ",
+    "title": "Logo Animation",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Logo Animation",
+    "format": "Motion graphics",
+    "driveId": "1_80-tLJdLlO6auANg1UQYZCOpZ5rEwOJ",
+    "url": "https://drive.google.com/file/d/1_80-tLJdLlO6auANg1UQYZCOpZ5rEwOJ/view",
+    "priorityGroup": 1,
+    "coverNumber": "48"
+  },
+  {
+    "id": "138bPJhCy7ZQrCePsfGhny4LOfPGVTaZt",
+    "title": "ElectHER — Edo Decides 2024",
+    "category": "Motion & Animation",
+    "description": "Election information brought to life through motion graphics.",
+    "agency": "ELECTHER",
+    "format": "Motion graphics",
+    "driveId": "138bPJhCy7ZQrCePsfGhny4LOfPGVTaZt",
+    "image": "assets/campaign-promises-DAQPfJzy.jpg",
+    "url": "https://drive.google.com/file/d/138bPJhCy7ZQrCePsfGhny4LOfPGVTaZt/view",
+    "priorityGroup": 1,
+    "coverNumber": "49"
+  },
+  {
+    "id": "1rndHuUx6TpINqxM_9BlKkYQf5alnjyWA",
+    "title": "Gender Equality — Now",
+    "category": "Motion & Animation",
+    "description": "An animated communication on gender equality.",
+    "agency": "GENDER EQUALITY",
+    "format": "Motion graphics",
+    "driveId": "1rndHuUx6TpINqxM_9BlKkYQf5alnjyWA",
+    "url": "https://drive.google.com/file/d/1rndHuUx6TpINqxM_9BlKkYQf5alnjyWA/view",
+    "priorityGroup": 1,
+    "coverNumber": "50"
+  },
+  {
+    "id": "1C6RSXi6OYl1rn3jGaBfKzNAFJjQpPEiF",
+    "title": "Feature",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Feature",
+    "format": "Motion graphics",
+    "driveId": "1C6RSXi6OYl1rn3jGaBfKzNAFJjQpPEiF",
+    "url": "https://drive.google.com/file/d/1C6RSXi6OYl1rn3jGaBfKzNAFJjQpPEiF/view",
+    "priorityGroup": 1,
+    "coverNumber": "51"
+  },
+  {
+    "id": "1P4mIn43mJ18Acrga-P0d6HyggYf3jaRb",
+    "title": "Fathersday Final",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Fathersday Final",
+    "format": "Motion graphics",
+    "driveId": "1P4mIn43mJ18Acrga-P0d6HyggYf3jaRb",
+    "url": "https://drive.google.com/file/d/1P4mIn43mJ18Acrga-P0d6HyggYf3jaRb/view",
+    "priorityGroup": 1,
+    "coverNumber": "52"
+  },
+  {
+    "id": "12Ypfldtzr2XhUkkAl_8D0R2XAjNJmBEP",
+    "title": "Sellersmart",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Sellersmart",
+    "format": "Motion graphics",
+    "driveId": "12Ypfldtzr2XhUkkAl_8D0R2XAjNJmBEP",
+    "url": "https://drive.google.com/file/d/12Ypfldtzr2XhUkkAl_8D0R2XAjNJmBEP/view",
+    "priorityGroup": 1,
+    "coverNumber": "53"
+  },
+  {
+    "id": "184QORwJ4UDn9owcwRAXoHMmFNnQtatpd",
+    "title": "9ja Biggest Countdown",
+    "category": "Motion & Animation",
+    "description": "Motion work from the 2023–2024 countdown project.",
+    "agency": "9JA COUNTDOWN",
+    "format": "Motion graphics",
+    "driveId": "184QORwJ4UDn9owcwRAXoHMmFNnQtatpd",
+    "image": "assets/9ja-drone-show-poster-RPIAxS5H.jpg",
+    "featured": true,
+    "url": "https://drive.google.com/file/d/184QORwJ4UDn9owcwRAXoHMmFNnQtatpd/view",
+    "priorityGroup": 1,
+    "coverNumber": "54"
+  },
+  {
+    "id": "1tMv1vFKNjD8rN1wMJgVWwttfd0KM-9OG",
+    "title": "Nigeria 2024",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "Nigeria 2024",
+    "format": "Motion graphics",
+    "driveId": "1tMv1vFKNjD8rN1wMJgVWwttfd0KM-9OG",
+    "url": "https://drive.google.com/file/d/1tMv1vFKNjD8rN1wMJgVWwttfd0KM-9OG/view",
+    "priorityGroup": 1,
+    "coverNumber": "55"
+  },
+  {
+    "id": "1OHTXyMUabQ8XXnWlqKUKgI72DOLM_ict",
+    "title": "2024 countdown",
+    "category": "Motion & Animation",
+    "description": "",
+    "agency": "2024 countdown",
+    "format": "Motion graphics",
+    "driveId": "1OHTXyMUabQ8XXnWlqKUKgI72DOLM_ict",
+    "url": "https://drive.google.com/file/d/1OHTXyMUabQ8XXnWlqKUKgI72DOLM_ict/view",
+    "priorityGroup": 1,
+    "coverNumber": "56"
+  },
+  {
+    "id": "motion-collection",
+    "title": "Additional motion studies",
+    "category": "Motion & Animation",
+    "description": "More work from the original portfolio collection.",
+    "format": "Video collection",
+    "agency": "THE ARCHIVE",
+    "links": [
+      {
+        "title": "lv_0_20260529104549.mp4",
+        "url": "https://drive.google.com/file/d/1eRogbzyodAacm08XiWW3qf-T1ZOH2OI0/view",
+        "driveId": "1eRogbzyodAacm08XiWW3qf-T1ZOH2OI0"
+      },
+      {
+        "title": "VID-20240923-WA0016.mp4",
+        "url": "https://drive.google.com/file/d/1GyL7_4yhfXDEHv9-Sh5ThRTGHB5zeTin/view",
+        "driveId": "1GyL7_4yhfXDEHv9-Sh5ThRTGHB5zeTin"
+      },
+      {
+        "title": "Final .mp4",
+        "url": "https://drive.google.com/file/d/1gyevkxpP5ViVV8rrx8od-9fcJizqyJLr/view",
+        "driveId": "1gyevkxpP5ViVV8rrx8od-9fcJizqyJLr"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "57"
+  },
+  {
+    "id": "brand-design",
+    "title": "Brand identity & packaging",
+    "category": "Brand & Graphic Design",
+    "description": "Brand identities, logo design, music artwork and packaging concepts. Includes Nomad, Poets on an Island, Lungo, Ose, Solution Driven and Eub-Fit. Packaging redesigns are presented as concept work.",
+    "agency": "IDENTITY",
+    "format": "Branding / Packaging concepts",
+    "driveId": "1qnDok_5vWXksuhi-Hu3vSegNvqkXyMOI",
+    "isDocument": true,
+    "featured": true,
+    "url": "https://drive.google.com/file/d/1qnDok_5vWXksuhi-Hu3vSegNvqkXyMOI/view",
+    "priorityGroup": 1,
+    "coverNumber": "58"
+  },
+  {
+    "id": "aremmic",
+    "title": "Aremmic — Visual direction",
+    "category": "Brand & Graphic Design",
+    "description": "Cover artwork and event visuals for gospel artist Aremmic.",
+    "image": "assets/aremmic-sweet-communion-BREJNrJX.jpg",
+    "format": "Music / Art direction",
+    "featured": true,
+    "links": [
+      {
+        "title": "echo it challenge-6.JPG",
+        "url": "https://drive.google.com/file/d/1neXEIcNaRJzlUwJtDsId31pbBJLS9PBy/view",
+        "driveId": "1neXEIcNaRJzlUwJtDsId31pbBJLS9PBy"
+      },
+      {
+        "title": "echo it challenge-1.JPG",
+        "url": "https://drive.google.com/file/d/1Uzmo9EDAqHNdxSMIM1fwgoZmqFi7NkyA/view",
+        "driveId": "1Uzmo9EDAqHNdxSMIM1fwgoZmqFi7NkyA"
+      },
+      {
+        "title": "echoes oflove thumb 1.jpg",
+        "url": "https://drive.google.com/file/d/1dRBZHLb14kPqxQgnSAANervJggxeYwPm/view",
+        "driveId": "1dRBZHLb14kPqxQgnSAANervJggxeYwPm"
+      },
+      {
+        "title": "echoes oflove thumbNAIL.JPG",
+        "url": "https://drive.google.com/file/d/1PGgw_6Jkzp6k9PiAA9amSFQi9KaCsAZU/view",
+        "driveId": "1PGgw_6Jkzp6k9PiAA9amSFQi9KaCsAZU"
+      },
+      {
+        "title": "Happy Father's Day.jpg",
+        "url": "https://drive.google.com/file/d/14KQFTmk-bU-15-CKL_VjyqNMjv11WD1M/view",
+        "driveId": "14KQFTmk-bU-15-CKL_VjyqNMjv11WD1M"
+      },
+      {
+        "title": "echo it challenge main.JPG",
+        "url": "https://drive.google.com/file/d/1PZwYzoYcdyv5YBfNq3XcpxE2Ridvq0ns/view",
+        "driveId": "1PZwYzoYcdyv5YBfNq3XcpxE2Ridvq0ns"
+      },
+      {
+        "title": "echo of love release date.jpg",
+        "url": "https://drive.google.com/file/d/1LiasMWuWL_xy8CXYjDz128yk_Drqvf_R/view",
+        "driveId": "1LiasMWuWL_xy8CXYjDz128yk_Drqvf_R"
+      },
+      {
+        "title": "echoes oflove thumb 2.jpg",
+        "url": "https://drive.google.com/file/d/12Yv7EpJs06gmReATV0RXUSI4W3yJ6v9G/view",
+        "driveId": "12Yv7EpJs06gmReATV0RXUSI4W3yJ6v9G"
+      },
+      {
+        "title": "echoes oflove thumb 3.jpg",
+        "url": "https://drive.google.com/file/d/1BpXDAiWsh1WyVQuJOppgZer97tcFof0j/view",
+        "driveId": "1BpXDAiWsh1WyVQuJOppgZer97tcFof0j"
+      },
+      {
+        "title": "echo it challenge Story size.JPG",
+        "url": "https://drive.google.com/file/d/1QaPslUNg2Na8hjbSWCKnORWEtxlbwCpZ/view",
+        "driveId": "1QaPslUNg2Na8hjbSWCKnORWEtxlbwCpZ"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "Live performance collage 01",
+        "image": "assets/1Ms4DQr46E49_cA8ECocRa7GLzbTR0hdM.webp",
+        "url": "https://drive.google.com/file/d/1Ms4DQr46E49_cA8ECocRa7GLzbTR0hdM/view"
+      },
+      {
+        "title": "Live performance collage 02",
+        "image": "assets/18DOQ_oAQOiFl1spU-Gn33WFjvFHSP8Bk.webp",
+        "url": "https://drive.google.com/file/d/18DOQ_oAQOiFl1spU-Gn33WFjvFHSP8Bk/view"
+      },
+      {
+        "title": "Live performance collage 03",
+        "image": "assets/1z9SX39o_JnL3fZbPUb2W4RSdY07pvBiI.webp",
+        "url": "https://drive.google.com/file/d/1z9SX39o_JnL3fZbPUb2W4RSdY07pvBiI/view"
+      },
+      {
+        "title": "Sweet Communion",
+        "image": "assets/1IDbNckLZyD6TEOuwpi_ZfqtenV7-647e.webp",
+        "url": "https://drive.google.com/file/d/1IDbNckLZyD6TEOuwpi_ZfqtenV7-647e/view"
+      },
+      {
+        "title": "Echo It — campaign montage",
+        "image": "assets/1neXEIcNaRJzlUwJtDsId31pbBJLS9PBy.webp",
+        "url": "https://drive.google.com/file/d/1neXEIcNaRJzlUwJtDsId31pbBJLS9PBy/view"
+      },
+      {
+        "title": "Echo It — story format",
+        "image": "assets/1QaPslUNg2Na8hjbSWCKnORWEtxlbwCpZ.webp",
+        "url": "https://drive.google.com/file/d/1QaPslUNg2Na8hjbSWCKnORWEtxlbwCpZ/view"
+      },
+      {
+        "title": "Echo It — main artwork",
+        "image": "assets/1PZwYzoYcdyv5YBfNq3XcpxE2Ridvq0ns.webp",
+        "url": "https://drive.google.com/file/d/1PZwYzoYcdyv5YBfNq3XcpxE2Ridvq0ns/view"
+      },
+      {
+        "title": "Echo It — campaign guide",
+        "image": "assets/1Uzmo9EDAqHNdxSMIM1fwgoZmqFi7NkyA.webp",
+        "url": "https://drive.google.com/file/d/1Uzmo9EDAqHNdxSMIM1fwgoZmqFi7NkyA/view"
+      },
+      {
+        "title": "Echoes of Love — video artwork 01",
+        "image": "assets/1dRBZHLb14kPqxQgnSAANervJggxeYwPm.webp",
+        "url": "https://drive.google.com/file/d/1dRBZHLb14kPqxQgnSAANervJggxeYwPm/view"
+      },
+      {
+        "title": "Echoes of Love — release date",
+        "image": "assets/1LiasMWuWL_xy8CXYjDz128yk_Drqvf_R.webp",
+        "url": "https://drive.google.com/file/d/1LiasMWuWL_xy8CXYjDz128yk_Drqvf_R/view"
+      },
+      {
+        "title": "Echoes of Love — video artwork 02",
+        "image": "assets/12Yv7EpJs06gmReATV0RXUSI4W3yJ6v9G.webp",
+        "url": "https://drive.google.com/file/d/12Yv7EpJs06gmReATV0RXUSI4W3yJ6v9G/view"
+      },
+      {
+        "title": "Echoes of Love — artist portrait",
+        "image": "assets/1PGgw_6Jkzp6k9PiAA9amSFQi9KaCsAZU.webp",
+        "url": "https://drive.google.com/file/d/1PGgw_6Jkzp6k9PiAA9amSFQi9KaCsAZU/view"
+      },
+      {
+        "title": "Echoes of Love — video artwork 03",
+        "image": "assets/1BpXDAiWsh1WyVQuJOppgZer97tcFof0j.webp",
+        "url": "https://drive.google.com/file/d/1BpXDAiWsh1WyVQuJOppgZer97tcFof0j/view"
+      },
+      {
+        "title": "Echoes of Love — cover artwork",
+        "image": "assets/1oIMna_F_Xgdci07sEAFVyYzau0DX4Q_1.webp",
+        "url": "https://drive.google.com/file/d/1oIMna_F_Xgdci07sEAFVyYzau0DX4Q_1/view"
+      },
+      {
+        "title": "Echoes of Love — merchandise",
+        "image": "assets/13K_-33cs2r6jVDppYW7zBmcEwuz0gnf6.webp",
+        "url": "https://drive.google.com/file/d/13K_-33cs2r6jVDppYW7zBmcEwuz0gnf6/view"
+      },
+      {
+        "title": "Afrofusion — Night of Worship",
+        "image": "assets/11QXB3reQ0kliq7yw5VYtv8E6jgHh-IfT.webp",
+        "url": "https://drive.google.com/file/d/11QXB3reQ0kliq7yw5VYtv8E6jgHh-IfT/view"
+      },
+      {
+        "title": "Lai Lai — cover artwork",
+        "image": "assets/1XStzhjYjYVsTYbNfoD-aURM1m-HeEuJD.webp",
+        "url": "https://drive.google.com/file/d/1XStzhjYjYVsTYbNfoD-aURM1m-HeEuJD/view"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "59"
+  },
+  {
+    "id": "social-design",
+    "title": "Campaigns, culture & social design",
+    "category": "Brand & Graphic Design",
+    "description": "Event flyers, promotional graphics and social media design.",
+    "image": "assets/afrojazz-festival-BzXh0X_1.jpg",
+    "format": "Campaign / Social media",
+    "url": "https://drive.google.com/drive/folders/1IAc7bxu0z263tLxcdqZ1XNgt_4p829ou",
+    "featured": true,
+    "gallery": [
+      {
+        "title": "Blue economy event banner",
+        "image": "assets/1oquylHalJpcf_iVZCVEKH6XLvqeFE0Rk.webp",
+        "url": "https://drive.google.com/file/d/1oquylHalJpcf_iVZCVEKH6XLvqeFE0Rk/view"
+      },
+      {
+        "title": "Christmas campaign",
+        "image": "assets/139Zb_cmjl14QcSRU6aeANCDTyl6H9CC2.webp",
+        "url": "https://drive.google.com/file/d/139Zb_cmjl14QcSRU6aeANCDTyl6H9CC2/view"
+      },
+      {
+        "title": "Mon Amour — Valentine promotion",
+        "image": "assets/1WYWs8JmvoHAe19gawUU0JVZ92irNV5Am.webp",
+        "url": "https://drive.google.com/file/d/1WYWs8JmvoHAe19gawUU0JVZ92irNV5Am/view"
+      },
+      {
+        "title": "SellerSmart — Father’s Day",
+        "image": "assets/14KQFTmk-bU-15-CKL_VjyqNMjv11WD1M.webp",
+        "url": "https://drive.google.com/file/d/14KQFTmk-bU-15-CKL_VjyqNMjv11WD1M/view"
+      },
+      {
+        "title": "Apparel design",
+        "image": "assets/1YuqBPh8l5tNGOUhSzzviqQV19G7kTqit.webp",
+        "url": "https://drive.google.com/file/d/1YuqBPh8l5tNGOUhSzzviqQV19G7kTqit/view"
+      },
+      {
+        "title": "Nigeria — Independence anniversary",
+        "image": "assets/1SBpktAVXOZipQR-jSF0j4NxzWgcwd95s.webp",
+        "url": "https://drive.google.com/file/d/1SBpktAVXOZipQR-jSF0j4NxzWgcwd95s/view"
+      },
+      {
+        "title": "Afrojazz Festival Nigeria",
+        "image": "assets/1QsQFIp2GuOe59I_fs1-XAeqT-mjULYTD.webp",
+        "url": "https://drive.google.com/file/d/1QsQFIp2GuOe59I_fs1-XAeqT-mjULYTD/view"
+      },
+      {
+        "title": "Veritas Student Week — concept 01",
+        "image": "assets/1kVJYcCwYIz--eulWsCHxEp423mZ4ttKE.webp",
+        "url": "https://drive.google.com/file/d/1kVJYcCwYIz--eulWsCHxEp423mZ4ttKE/view"
+      },
+      {
+        "title": "Veritas Student Week — concept 02",
+        "image": "assets/1GzfKJ68v3ZPE_zPTHJ31QKgHrccp9XW7.webp",
+        "url": "https://drive.google.com/file/d/1GzfKJ68v3ZPE_zPTHJ31QKgHrccp9XW7/view"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "60"
+  },
+  {
+    "id": "electher-design",
+    "title": "ElectHER — Campaign design",
+    "category": "Brand & Graphic Design",
+    "description": "Infographics and campaign visuals for women’s political participation in Edo Decides 2024.",
+    "image": "assets/campaign-promises-DAQPfJzy.jpg",
+    "format": "Information design / Campaign",
+    "url": "https://drive.google.com/drive/folders/1IAc7bxu0z263tLxcdqZ1XNgt_4p829ou",
+    "gallery": [
+      {
+        "title": "Gender situation room",
+        "image": "assets/1Yvul_ePEHdsMQc0MlZ35vZBA_dHTtYMg.webp",
+        "url": "https://drive.google.com/file/d/1Yvul_ePEHdsMQc0MlZ35vZBA_dHTtYMg/view"
+      },
+      {
+        "title": "Support to women’s political participation",
+        "image": "assets/1sMNeOHGt49t3sgvupJWIqHKfrxyrSjsY.webp",
+        "url": "https://drive.google.com/file/d/1sMNeOHGt49t3sgvupJWIqHKfrxyrSjsY/view"
+      },
+      {
+        "title": "Edo State — electorate profile",
+        "image": "assets/1bMHy_hCmXOZV2XWUokGuzwXCXBT8mGMl.webp",
+        "url": "https://drive.google.com/file/d/1bMHy_hCmXOZV2XWUokGuzwXCXBT8mGMl/view"
+      },
+      {
+        "title": "Women in government",
+        "image": "assets/1EkGqiy9Xl9PgJCJqIbqcylEZ558zFV-a.webp",
+        "url": "https://drive.google.com/file/d/1EkGqiy9Xl9PgJCJqIbqcylEZ558zFV-a/view"
+      },
+      {
+        "title": "Electorate — age distribution",
+        "image": "assets/1c6ViyejzEKREAF25etBdMhmhZ4VBtxaF.webp",
+        "url": "https://drive.google.com/file/d/1c6ViyejzEKREAF25etBdMhmhZ4VBtxaF/view"
+      },
+      {
+        "title": "Female candidates — election history",
+        "image": "assets/1IGeIPmgr3qm1nnNVlei-09R7DP0Ba5BN.webp",
+        "url": "https://drive.google.com/file/d/1IGeIPmgr3qm1nnNVlei-09R7DP0Ba5BN/view"
+      },
+      {
+        "title": "Candidates & campaign promises",
+        "image": "assets/1I_LVKmPICgEufTTML0siV5Ut5N0hK9m7.webp",
+        "url": "https://drive.google.com/file/d/1I_LVKmPICgEufTTML0siV5Ut5N0hK9m7/view"
+      },
+      {
+        "title": "Nigerian Women Trust Fund",
+        "image": "assets/1QxOlSMwvlyrK2PCj3eTBGmfKtt6axUch.webp",
+        "url": "https://drive.google.com/file/d/1QxOlSMwvlyrK2PCj3eTBGmfKtt6axUch/view"
+      },
+      {
+        "title": "Women leaders — timeline",
+        "image": "assets/1xQyfNcc08dWs4131X5Gu8ueH2os5lYHy.webp",
+        "url": "https://drive.google.com/file/d/1xQyfNcc08dWs4131X5Gu8ueH2os5lYHy/view"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "61"
+  },
+  {
+    "id": "spatial",
+    "title": "Spatial & exhibition design",
+    "category": "Brand & Graphic Design",
+    "description": "Exhibition and spatial design concepts rendered in 3D.",
+    "image": "assets/trinasolar-aerial-Bp3ssrzm.png",
+    "format": "3D / Exhibition",
+    "url": "https://preview--justdave-premium-story.lovable.app/3d-designs",
+    "priorityGroup": 1,
+    "coverNumber": "62"
+  },
+  {
+    "id": "print",
+    "title": "Print & publication",
+    "category": "Brand & Graphic Design",
+    "description": "Book covers, brochures and publication design.",
+    "image": "assets/healing-book-duo-Cqat1h1f.jpg",
+    "format": "Editorial / Print",
+    "url": "https://preview--justdave-premium-story.lovable.app/print-designs",
+    "priorityGroup": 1,
+    "coverNumber": "63"
+  },
+  {
+    "id": "photography",
+    "title": "Portraits, fashion & people",
+    "category": "Photography",
+    "description": "A collection of studio, beauty, fashion and bridal photographs.",
+    "image": "assets/14Y8VJB0cyDvQPGu7ZLm7JVkON05gNzMd.webp",
+    "format": "Photography / 19 images",
+    "featured": true,
+    "gallery": [
+      {
+        "title": "Bridal fashion",
+        "image": "assets/1T48iMCmw8tpzleFUslAp_4hnXrBXIx70.webp",
+        "url": "https://drive.google.com/file/d/1T48iMCmw8tpzleFUslAp_4hnXrBXIx70/view?usp=drivesdk",
+        "driveId": "1T48iMCmw8tpzleFUslAp_4hnXrBXIx70"
+      },
+      {
+        "title": "Beauty portrait — profile",
+        "image": "assets/1fAfCiZmi-VQUaDleAWVwNTuFy1QCHNdy.webp",
+        "url": "https://drive.google.com/file/d/1fAfCiZmi-VQUaDleAWVwNTuFy1QCHNdy/view?usp=drivesdk",
+        "driveId": "1fAfCiZmi-VQUaDleAWVwNTuFy1QCHNdy"
+      },
+      {
+        "title": "Beauty portrait — expression",
+        "image": "assets/1NHy3bpX3E8BwL5GkTB9DIplEL95sUITc.webp",
+        "url": "https://drive.google.com/file/d/1NHy3bpX3E8BwL5GkTB9DIplEL95sUITc/view?usp=drivesdk",
+        "driveId": "1NHy3bpX3E8BwL5GkTB9DIplEL95sUITc"
+      },
+      {
+        "title": "Bridal portrait — interior",
+        "image": "assets/1cCh2_TSI2e29FsU42VLsgizcYDzISUS1.webp",
+        "url": "https://drive.google.com/file/d/1cCh2_TSI2e29FsU42VLsgizcYDzISUS1/view?usp=drivesdk",
+        "driveId": "1cCh2_TSI2e29FsU42VLsgizcYDzISUS1"
+      },
+      {
+        "title": "Bridal portrait — gold",
+        "image": "assets/1pZY3N7_AKdfNcdpbbclJlzrpMf_891a5.webp",
+        "url": "https://drive.google.com/file/d/1pZY3N7_AKdfNcdpbbclJlzrpMf_891a5/view?usp=drivesdk",
+        "driveId": "1pZY3N7_AKdfNcdpbbclJlzrpMf_891a5"
+      },
+      {
+        "title": "Floral portrait",
+        "image": "assets/1OakJ-DAmIn23Zjhagjt29ONL1YjsYMYU.webp",
+        "url": "https://drive.google.com/file/d/1OakJ-DAmIn23Zjhagjt29ONL1YjsYMYU/view?usp=drivesdk",
+        "driveId": "1OakJ-DAmIn23Zjhagjt29ONL1YjsYMYU"
+      },
+      {
+        "title": "Outdoor portrait — burgundy",
+        "image": "assets/1QPwVQcDhk_lDqmojm_ta9-D2dNQfH880.webp",
+        "url": "https://drive.google.com/file/d/1QPwVQcDhk_lDqmojm_ta9-D2dNQfH880/view?usp=drivesdk",
+        "driveId": "1QPwVQcDhk_lDqmojm_ta9-D2dNQfH880"
+      },
+      {
+        "title": "Fashion portrait — red",
+        "image": "assets/1fNUyl8fwlcPhZat__hh0GDpo1IYD9anA.webp",
+        "url": "https://drive.google.com/file/d/1fNUyl8fwlcPhZat__hh0GDpo1IYD9anA/view?usp=drivesdk",
+        "driveId": "1fNUyl8fwlcPhZat__hh0GDpo1IYD9anA"
+      },
+      {
+        "title": "Fashion study",
+        "image": "assets/1QCUe4IjZbcrnnQSm-b38NnmuH5_OHlgh.webp",
+        "url": "https://drive.google.com/file/d/1QCUe4IjZbcrnnQSm-b38NnmuH5_OHlgh/view?usp=drivesdk",
+        "driveId": "1QCUe4IjZbcrnnQSm-b38NnmuH5_OHlgh"
+      },
+      {
+        "title": "Fashion portrait — blue",
+        "image": "assets/1lHusjShL70GGOsTgLm82xBndausSV2iq.webp",
+        "url": "https://drive.google.com/file/d/1lHusjShL70GGOsTgLm82xBndausSV2iq/view?usp=drivesdk",
+        "driveId": "1lHusjShL70GGOsTgLm82xBndausSV2iq"
+      },
+      {
+        "title": "Fashion portrait — staircase",
+        "image": "assets/1NEYR3NySmWi-sUO19km_SZTEO14eD7kB.webp",
+        "url": "https://drive.google.com/file/d/1NEYR3NySmWi-sUO19km_SZTEO14eD7kB/view?usp=drivesdk",
+        "driveId": "1NEYR3NySmWi-sUO19km_SZTEO14eD7kB"
+      },
+      {
+        "title": "Studio portrait — seated",
+        "image": "assets/1mgxKXXPf_ayh_G6XSTAcjCa2jWT1F6J_.webp",
+        "url": "https://drive.google.com/file/d/1mgxKXXPf_ayh_G6XSTAcjCa2jWT1F6J_/view?usp=drivesdk",
+        "driveId": "1mgxKXXPf_ayh_G6XSTAcjCa2jWT1F6J_"
+      },
+      {
+        "title": "Studio portrait — black",
+        "image": "assets/1ncaP_gD3hg7fAfSo4oR18-jzc5qyLz7t.webp",
+        "url": "https://drive.google.com/file/d/1ncaP_gD3hg7fAfSo4oR18-jzc5qyLz7t/view?usp=drivesdk",
+        "driveId": "1ncaP_gD3hg7fAfSo4oR18-jzc5qyLz7t"
+      },
+      {
+        "title": "Studio portrait — green",
+        "image": "assets/1G_yLUWPqRuN7jjMvUg_EASYad7JMreMA.webp",
+        "url": "https://drive.google.com/file/d/1G_yLUWPqRuN7jjMvUg_EASYad7JMreMA/view?usp=drivesdk",
+        "driveId": "1G_yLUWPqRuN7jjMvUg_EASYad7JMreMA"
+      },
+      {
+        "title": "Bridal portrait",
+        "image": "assets/1kUc5A8ywmVsdSlZpxWIo7KeVGiHddhWO.webp",
+        "url": "https://drive.google.com/file/d/1kUc5A8ywmVsdSlZpxWIo7KeVGiHddhWO/view?usp=drivesdk",
+        "driveId": "1kUc5A8ywmVsdSlZpxWIo7KeVGiHddhWO"
+      },
+      {
+        "title": "Wedding portrait",
+        "image": "assets/18SynTK6TCyCsDk3NjjWskARtiAj4Y9pR.webp",
+        "url": "https://drive.google.com/file/d/18SynTK6TCyCsDk3NjjWskARtiAj4Y9pR/view?usp=drivesdk",
+        "driveId": "18SynTK6TCyCsDk3NjjWskARtiAj4Y9pR"
+      },
+      {
+        "title": "Beauty portrait",
+        "image": "assets/14Y8VJB0cyDvQPGu7ZLm7JVkON05gNzMd.webp",
+        "url": "https://drive.google.com/file/d/14Y8VJB0cyDvQPGu7ZLm7JVkON05gNzMd/view?usp=drivesdk",
+        "driveId": "14Y8VJB0cyDvQPGu7ZLm7JVkON05gNzMd"
+      },
+      {
+        "title": "Monochrome portrait",
+        "image": "assets/1_16W2N9gK_4dtnwHIrE3V2dtotqXUa1v.webp",
+        "url": "https://drive.google.com/file/d/1_16W2N9gK_4dtnwHIrE3V2dtotqXUa1v/view?usp=drivesdk",
+        "driveId": "1_16W2N9gK_4dtnwHIrE3V2dtotqXUa1v"
+      },
+      {
+        "title": "Kevin Ansi — portrait",
+        "image": "assets/1lbMH0dO2bG01_v4n4uzJ5EGIn9h1K3dH.webp",
+        "url": "https://drive.google.com/file/d/1lbMH0dO2bG01_v4n4uzJ5EGIn9h1K3dH/view?usp=drivesdk",
+        "driveId": "1lbMH0dO2bG01_v4n4uzJ5EGIn9h1K3dH"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "64"
+  },
+  {
+    "id": "social-management",
+    "title": "Social media management",
+    "category": "Digital & Social",
+    "description": "Social media management work across development, beauty, health, aviation and finance.",
+    "agency": "DIGITAL",
+    "format": "Social media management",
+    "links": [
+      {
+        "title": "ECOWAS Peace Fund",
+        "url": "https://www.instagram.com/ecowas.peacefund"
+      },
+      {
+        "title": "Lizaffair Beauty Spa",
+        "url": "https://www.instagram.com/lizaffairbeautyspa"
+      },
+      {
+        "title": "Bellevue Dental Clinic",
+        "url": "https://www.instagram.com/bellevuedentalclinic"
+      },
+      {
+        "title": "Raymart Aviation",
+        "url": "https://www.instagram.com/raymartaviation"
+      },
+      {
+        "title": "Gianni Capital LLC",
+        "url": "https://www.instagram.com/gianni.capital"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "65"
+  },
+  {
+    "id": "access-bank",
+    "title": "Access Bank — Commercial illustrations",
+    "category": "Brand & Graphic Design",
+    "description": "Illustration work for a television commercial.",
+    "agency": "ACCESS BANK",
+    "format": "Illustration / Television",
+    "driveId": "1RRHAjP9b-sufx85jBXuBh1ZPqskIA0KZ",
+    "url": "https://drive.google.com/file/d/1RRHAjP9b-sufx85jBXuBh1ZPqskIA0KZ/view",
+    "priorityGroup": 1,
+    "coverNumber": "66"
+  },
+  {
+    "id": "logo-design",
+    "title": "Selected logo identities",
+    "category": "Brand & Graphic Design",
+    "description": "Selected visual work from the original design portfolio.",
+    "agency": "Selected logo identities",
+    "format": "Logo / Identity",
+    "gallery": [
+      {
+        "title": "Thread for Trends",
+        "image": "assets/1X9bZiOnqyyTHdS1LQGCiuxxG4Yl3W7R3.webp",
+        "url": "https://drive.google.com/file/d/1X9bZiOnqyyTHdS1LQGCiuxxG4Yl3W7R3/view"
+      },
+      {
+        "title": "L’Avenir Renaissance Foundation",
+        "image": "assets/13_-aqXF1i_q0DnMx2dhtB8jIBOSWFN76.webp",
+        "url": "https://drive.google.com/file/d/13_-aqXF1i_q0DnMx2dhtB8jIBOSWFN76/view"
+      },
+      {
+        "title": "Gada",
+        "image": "assets/1W2IupT63whACRuXqz7JEw0XpTeFXgOGY.webp",
+        "url": "https://drive.google.com/file/d/1W2IupT63whACRuXqz7JEw0XpTeFXgOGY/view"
+      },
+      {
+        "title": "Adoration Band — symbol",
+        "image": "assets/1sSFkqfDaOQwjDOejza1rA3YTQyqf5gwS.webp",
+        "url": "https://drive.google.com/file/d/1sSFkqfDaOQwjDOejza1rA3YTQyqf5gwS/view"
+      },
+      {
+        "title": "Adoration Band — wordmark",
+        "image": "assets/1k_mHrXj7T94dB-7BHrcM1yyH4MA5uqFd.webp",
+        "url": "https://drive.google.com/file/d/1k_mHrXj7T94dB-7BHrcM1yyH4MA5uqFd/view"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "67"
+  },
+  {
+    "id": "women-spotlight",
+    "title": "Adamawa Women — Spotlight",
+    "category": "Brand & Graphic Design",
+    "description": "Selected visual work from the original design portfolio.",
+    "agency": "Adamawa Women",
+    "format": "Campaign / Social design",
+    "gallery": [
+      {
+        "title": "Hajiya Zainab S. Maina",
+        "image": "assets/13xMX7NZgkRJjQVjvxjnynEAP-vg5YRtv.webp",
+        "url": "https://drive.google.com/file/d/13xMX7NZgkRJjQVjvxjnynEAP-vg5YRtv/view"
+      },
+      {
+        "title": "Kaltumi Abdulazeez",
+        "image": "assets/1nR7pipnY9QcY9FK4ENc4faUNe0zVAEpV.webp",
+        "url": "https://drive.google.com/file/d/1nR7pipnY9QcY9FK4ENc4faUNe0zVAEpV/view"
+      },
+      {
+        "title": "SBG in the news",
+        "image": "assets/1yRj3C8QoGPM5j6WtX41supi-a4WylAig.webp",
+        "url": "https://drive.google.com/file/d/1yRj3C8QoGPM5j6WtX41supi-a4WylAig/view"
+      },
+      {
+        "title": "Aisha Halilu Buhari",
+        "image": "assets/15zeLY5m9EJ_vIMir6XzJJI0EB0B60Dvf.webp",
+        "url": "https://drive.google.com/file/d/15zeLY5m9EJ_vIMir6XzJJI0EB0B60Dvf/view"
+      },
+      {
+        "title": "Binta Masi Garba",
+        "image": "assets/1NDkgP2D3wATrf89lOiQWhr0c_yg9mWA4.webp",
+        "url": "https://drive.google.com/file/d/1NDkgP2D3wATrf89lOiQWhr0c_yg9mWA4/view"
+      },
+      {
+        "title": "Lami Ahmadu Fintiri",
+        "image": "assets/13ARwFP2PsTUXl4oBHNn3c_6C7C4v-9E_.webp",
+        "url": "https://drive.google.com/file/d/13ARwFP2PsTUXl4oBHNn3c_6C7C4v-9E_/view"
+      },
+      {
+        "title": "International Women’s Day",
+        "image": "assets/1NpQYhA61mqnw-FU7Ccglyepx-gkJc7lV.webp",
+        "url": "https://drive.google.com/file/d/1NpQYhA61mqnw-FU7Ccglyepx-gkJc7lV/view"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "68"
+  },
+  {
+    "id": "film-artwork",
+    "title": "Film artwork & release campaigns",
+    "category": "Brand & Graphic Design",
+    "description": "Selected visual work from the original design portfolio.",
+    "agency": "Film artwork & release campaigns",
+    "format": "Film / Poster design",
+    "gallery": [
+      {
+        "title": "Valentine — character artwork",
+        "image": "assets/1qovPV6cMPd-Cq2i_GLA8qWxdEYSiLaT2.webp",
+        "url": "https://drive.google.com/file/d/1qovPV6cMPd-Cq2i_GLA8qWxdEYSiLaT2/view"
+      },
+      {
+        "title": "Post-release — cast campaign",
+        "image": "assets/1Cd40y651e9U2vqsGJp5R5z-UifUkCQMb.webp",
+        "url": "https://drive.google.com/file/d/1Cd40y651e9U2vqsGJp5R5z-UifUkCQMb/view"
+      }
+    ],
+    "priorityGroup": 1,
+    "coverNumber": "69"
+  },
+  {
+    "id": "divine-01",
+    "title": "Digital Credit Management System",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A digital credit management platform developed for Sureword Investment & Credit to support digital presentation of financial services, customer access and credit-related workflows. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://surewordcredit.com.ng",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "01"
+  },
+  {
+    "id": "divine-02",
+    "title": "Nigerian Mining Cadastre Office – Official Government Website",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A government digital platform for the Nigerian Mining Cadastre Office, providing access to mineral-title information, applications, publications, services, news and institutional resources. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://miningcadastre.gov.ng",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "02"
+  },
+  {
+    "id": "divine-03",
+    "title": "CherryBrooks Limited – Corporate Website",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A corporate digital platform for an AI and technology solutions company, presenting its services, capabilities, digital transformation offering and technology-focused business proposition. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://cherrybrooks.ng",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "03"
+  },
+  {
+    "id": "divine-04",
+    "title": "GoCallAI – AI-Powered Customer Service Platform",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "An AI customer service platform built around intelligent voice agents and omnichannel customer engagement, including calls, WhatsApp, email and social messaging workflows. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://gocallai.ng",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "04"
+  },
+  {
+    "id": "divine-05",
+    "title": "Beels Finance – Credit-Led FinTech System",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A fintech solution focused on digital financial services and credit operations, designed to support the delivery and management of credit-led financial products. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://beelsfinance.com",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "05"
+  },
+  {
+    "id": "divine-06",
+    "title": "AIDAA CRM – Custom Business CRM Solution",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A custom CRM solution designed to help businesses organize customer information, manage relationships and support structured business operations through a centralized platform. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://aidaa.cr8tify.com",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "06"
+  },
+  {
+    "id": "divine-07",
+    "title": "Citiscape Grand Alliance – Architecture & Construction Website",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A professional digital platform for an architecture, engineering and construction organization, showcasing its services, project capabilities and multidisciplinary expertise. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://citiscapegrandalliance.com",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "07"
+  },
+  {
+    "id": "divine-08",
+    "title": "FinSight AI – AI-Powered Financial Management Tool",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "An AI-powered financial management platform supporting automated bookkeeping, transaction classification, cash-flow forecasting, financial reporting and business finance visibility. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://finsightai.beelsfinance.com",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "08"
+  },
+  {
+    "id": "divine-09",
+    "title": "Online CBT Examination Solution",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A web-based computer-based testing platform designed to support online examinations, candidate participation and structured digital assessment workflows. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://remlinkconsults.com/cbt",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "09"
+  },
+  {
+    "id": "divine-10",
+    "title": "SpaOS – Spa Automation System",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A conversational booking and automation platform for spa businesses, supporting appointment scheduling, deposits, client management, service management and customer re-engagement. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://spa.divincreationss.com",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "10"
+  },
+  {
+    "id": "divine-11",
+    "title": "Event Ticketing Solution",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A digital ticketing solution developed to support event registration and ticket-based access, helping organizers manage event participation through an online platform. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://ticket.samcleans.com",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "11"
+  },
+  {
+    "id": "divine-12",
+    "title": "RCCG Divine Throne – Church Website",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A church website providing information about the ministry, mission, leadership, departments, programmes, services and ways for members and visitors to connect. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://rccgdivinethrone.org.uk",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "12"
+  },
+  {
+    "id": "divine-13",
+    "title": "Glass & Furniture Market – Digital Marketplace",
+    "category": "Software & AI",
+    "agency": "DIVINE-CREATIONS",
+    "format": "Software & AI / Divine-Creations",
+    "description": "A technology-driven marketplace connecting customers with verified artisans and suppliers for glass and furniture solutions, including product discovery, custom services and vendor participation. Listed in the Divine-Creations Technology Limited project portfolio.",
+    "url": "https://www.glassandfurnituremarket.com/shop",
+    "links": [
+      {
+        "title": "View Divine-Creations project portfolio (PDF)",
+        "url": "assets/divine-creations-portfolio.pdf"
+      }
+    ],
+    "priorityGroup": 1,
+    "featured": true,
+    "coverNumber": "13"
+  }
+]

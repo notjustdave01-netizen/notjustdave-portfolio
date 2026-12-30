@@ -1,0 +1,1 @@
+function redirectWallpapers(){if(location.hash==='#wallpapers')location.replace('/wallpapers/');}redirectWallpapers();addEventListener('hashchange',redirectWallpapers);
