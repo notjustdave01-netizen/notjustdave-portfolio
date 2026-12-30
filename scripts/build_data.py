@@ -73,6 +73,33 @@ FEATURED_ORDER = [
 
 MIN_VIDEO_THUMB_BYTES = 16000
 
+CASE_STUDIES = {
+    "1Q14SWp7pJ8BIR_pgG_ioAlB1oEEnFV-J": {
+        "client": "UNFPA Nigeria",
+        "role": "Director, Cinematographer & Editor",
+        "deliverables": "Documentary film · Field interviews · Broadcast & web masters",
+        "challenge": "Translate a field-level livelihoods programme into a clear, human-centred documentary that resonates with both international development stakeholders and local communities.",
+        "approach": "Directed on-location field coverage and interviews with grounded visual framing, natural soundscapes, and a structured narrative edit designed for global programme reporting and advocacy.",
+        "outcome": "Delivered a polished documentary film supporting UNFPA Nigeria’s programme communications across stakeholder and public channels.",
+    },
+    "aremmic": {
+        "client": "Aremmic",
+        "role": "Creative & Visual Director",
+        "deliverables": "Release cover artwork · Event visuals · Multi-format promotional assets",
+        "challenge": "Build a cohesive visual world around the Sweet Communion release and live event that stands out across streaming platforms, stage visuals, and social channels.",
+        "approach": "Combined editorial photography direction, layered graphic composition, and bespoke typographic styling to create one unified visual language spanning cover art and event collateral.",
+        "outcome": "Delivered a complete 10-piece visual direction suite ready for digital distribution, event promotion, and social rollout.",
+    },
+    "spatial": {
+        "client": "Spatial & Exhibition Concepts (incl. TrinaSolar)",
+        "role": "3D & Spatial Designer",
+        "deliverables": "3D booth & exhibition renders · Aerial layout views · Visual presentation stills",
+        "challenge": "Help brands and exhibitors visualize physical booths, visitor flow, and brand presence accurately before committing budget to physical fabrication.",
+        "approach": "Modeled architectural exhibition spaces in 3D with realistic lighting, brand signage placement, and aerial perspectives so stakeholders can review spatial layout from every angle.",
+        "outcome": "Produced presentation-ready 3D spatial concepts that accelerate client sign-off and guide on-site build teams.",
+    },
+}
+
 
 def get_image_dimensions(data: bytes) -> tuple[int, int] | None:
     if len(data) < 24:
@@ -366,6 +393,7 @@ def main() -> None:
             "gallery": gallery,
             "links": p.get("links"),
             "items": p.get("items"),
+            "caseStudy": CASE_STUDIES.get(pid),
             "coverNumber": f"{idx:02d}",
         }
         # Drop None keys to keep JSON clean

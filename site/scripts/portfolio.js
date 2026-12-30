@@ -120,6 +120,9 @@
     }
 
     cover.append(el('span', 'card-badge', project.category));
+    if (project.caseStudy) {
+      cover.append(el('span', 'case-badge', 'Case Study'));
+    }
     const isVideo = Boolean(project.driveId && !project.isDocument && !project.gallery);
     cover.append(el('span', 'card-play', isVideo ? '▶' : '↗'));
     return cover;
@@ -328,6 +331,38 @@
 
     if (project.description) {
       detailEl.append(el('p', 'detail-desc', project.description));
+    }
+
+    if (project.caseStudy) {
+      const cs = project.caseStudy;
+      const box = el('section', 'case-study-box');
+      box.setAttribute('aria-label', 'Case study overview');
+
+      const metaRow = el('div', 'case-study-meta');
+      const addMeta = (k, v) => {
+        if (!v) return;
+        const s = el('span');
+        s.append(el('strong', null, `${k}: `), document.createTextNode(v));
+        metaRow.append(s);
+      };
+      addMeta('Client', cs.client);
+      addMeta('Role', cs.role);
+      addMeta('Deliverables', cs.deliverables);
+      box.append(metaRow);
+
+      const grid = el('div', 'case-study-grid');
+      [
+        ['Challenge', cs.challenge],
+        ['Approach', cs.approach],
+        ['Outcome', cs.outcome],
+      ].forEach(([heading, text]) => {
+        if (!text) return;
+        const col = el('div', 'case-study-col');
+        col.append(el('h3', null, heading), el('p', null, text));
+        grid.append(col);
+      });
+      box.append(grid);
+      detailEl.append(box);
     }
 
     if (project.unavailable) {
@@ -552,6 +587,7 @@
       { label: 'Filter: Photography', sub: 'Discipline', run: () => jumpToDiscipline('Photography') },
       { label: 'Filter: UN & Development', sub: 'Discipline', run: () => jumpToDiscipline('UN & Development') },
       { label: 'Start a Project / Quick Brief Builder', sub: 'Section', run: () => { window.location.hash = '#contact'; } },
+      { label: 'Download Capabilities Deck (PDF)', sub: 'Media Kit', run: () => { window.open('/assets/notjustdave-capabilities-deck.pdf', '_blank', 'noopener'); } },
       { label: 'Open Free Designer Wallpapers', sub: 'Page', run: () => { window.location.href = '/wallpapers/'; } },
       {
         label: 'Copy email: notjustdave01@gmail.com',

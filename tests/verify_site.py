@@ -179,11 +179,19 @@ def run_checks():
             page.keyboard.press("Escape")
             page.wait_for_timeout(150)
 
-            # SEO & OpenGraph metadata + static files check
+            # Case Study panel check
+            page.evaluate("window.location.hash = '#project=aremmic'")
+            page.wait_for_selector("#project-dialog[open] .case-study-box")
+            cs_text = page.locator(".case-study-box").inner_text().lower()
+            assert "challenge" in cs_text and "approach" in cs_text and "outcome" in cs_text
+            page.keyboard.press("Escape")
+            page.wait_for_timeout(150)
+
+            # SEO, OpenGraph metadata & static files (including Capabilities Deck PDF) check
             og_img = page.locator('meta[property="og:image"]').get_attribute("content")
             assert og_img and "og-card.png" in og_img, f"Missing og:image: {og_img}"
             assert page.locator('script[type="application/ld+json"]').count() == 1
-            for static_path in ["/assets/og-card.png", "/robots.txt", "/sitemap.xml"]:
+            for static_path in ["/assets/og-card.png", "/assets/notjustdave-capabilities-deck.pdf", "/robots.txt", "/sitemap.xml"]:
                 r = page.request.get(base + static_path)
                 assert r.status == 200, f"{static_path} returned {r.status}"
 
