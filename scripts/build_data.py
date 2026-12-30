@@ -64,12 +64,14 @@ FEATURED_ORDER = [
     "184QORwJ4UDn9owcwRAXoHMmFNnQtatpd",  # 5. Motion & 3D (9ja Drone Show)
     "1U8uevZIcjVn6qh7KskoejoG2TKJTeYNf",  # 6. Film & Direction (I Am Nigerian)
     "spatial",                            # 7. Brand & Design (Spatial & 3D)
-    "11l0cltiRGkfx9jIXQVOopMZKNVrNH4ke",  # 8. Videography (Tasty Tom)
+    "17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t",  # 8. Videography (SID-US Annual Dinner)
     "photo-fashion",                      # 9. Photography (Fashion Studies)
     "138bPJhCy7ZQrCePsfGhny4LOfPGVTaZt",  # 10. Motion & 3D (ElectHER Edo Decides)
     "unicef-co-creation",                 # 11. UN & Development (UNICEF)
-    "1Zbpn48ZEy37hz3x0jciDbhVND8yx1kAL",  # 12. Film & Direction (NACETEM G-STIC)
+    "1-UEVXSX3m73TBA_j9K6yJRt6HcSV-wYJ",  # 12. Film & Direction (HRDA Documentary)
 ]
+
+MIN_VIDEO_THUMB_BYTES = 16000
 
 
 def get_image_dimensions(data: bytes) -> tuple[int, int] | None:
@@ -95,6 +97,8 @@ def get_image_dimensions(data: bytes) -> tuple[int, int] | None:
                 i += 2
             else:
                 seg_len = struct.unpack(">H", data[i + 2 : i + 4])[0]
+                if seg_len < 2:
+                    return None
                 i += 2 + seg_len
         return None
     if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
@@ -111,25 +115,30 @@ def get_image_dimensions(data: bytes) -> tuple[int, int] | None:
     return None
 
 
-def fetch_drive_thumb(drive_id: str, out_path: Path) -> bool:
+def fetch_drive_thumb(drive_id: str, out_path: Path, is_video: bool = False) -> bool:
+    min_bytes = MIN_VIDEO_THUMB_BYTES if is_video else 4000
     if out_path.exists():
-        dims = get_image_dimensions(out_path.read_bytes())
-        if dims and dims[0] >= 400:
+        raw = out_path.read_bytes()
+        dims = get_image_dimensions(raw)
+        if dims and dims[0] >= 400 and len(raw) >= min_bytes:
             return True
         out_path.unlink(missing_ok=True)
     url = f"https://drive.google.com/thumbnail?id={drive_id}&sz=w1200"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = resp.read()
-        dims = get_image_dimensions(data)
-        if not dims or dims[0] < 400:
-            return False
-        out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_bytes(data)
-        return True
-    except Exception:
-        return False
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = resp.read()
+            dims = get_image_dimensions(data)
+            if not dims or dims[0] < 400 or len(data) < min_bytes:
+                return False
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            out_path.write_bytes(data)
+            return True
+        except Exception:
+            if attempt == 2:
+                return False
+    return False
 
 
 def normalize_title(pid: str, raw: str) -> str:
@@ -277,22 +286,22 @@ def main() -> None:
     # Collect Drive IDs to fetch high-res thumbnails for:
     # 1) All 19 photography gallery frames
     # 2) All video/motion/UN projects with a driveId and no existing local image (skip document-only items)
-    drive_targets: dict[str, Path] = {}
+    drive_targets: dict[str, tuple[Path, bool]] = {}
     for p in kept:
         if p.get("id") == "photography":
             for g in p.get("gallery") or []:
                 did = g.get("driveId")
                 if did:
-                    drive_targets[did] = THUMBS_DIR / f"photo-{did}.jpg"
-        elif p.get("driveId") and not p.get("image") and not p.get("isDocument"):
+                    drive_targets[did] = (THUMBS_DIR / f"photo-{did}.jpg", False)
+        elif p.get("driveId") and not p.get("image") and not p.get("logos") and not p.get("isDocument"):
             did = p["driveId"]
-            drive_targets[did] = THUMBS_DIR / f"vid-{did}.jpg"
+            drive_targets[did] = (THUMBS_DIR / f"vid-{did}.jpg", True)
 
     fetched: dict[str, str] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         future_map = {
-            pool.submit(fetch_drive_thumb, did, path): (did, path)
-            for did, path in drive_targets.items()
+            pool.submit(fetch_drive_thumb, did, path, is_vid): (did, path)
+            for did, (path, is_vid) in drive_targets.items()
         }
         for fut in concurrent.futures.as_completed(future_map):
             did, path = future_map[fut]
@@ -351,6 +360,8 @@ def main() -> None:
             "logos": logos,
             "driveId": p.get("driveId"),
             "isDocument": bool(p.get("isDocument", False)),
+            "unavailable": True if p.get("unavailable") else None,
+            "previewNote": p.get("previewNote"),
             "url": p.get("url"),
             "gallery": gallery,
             "links": p.get("links"),

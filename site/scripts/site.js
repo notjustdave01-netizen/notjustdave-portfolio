@@ -7,17 +7,46 @@
   const progressBar = document.getElementById('scroll-progress');
   const motionToggle = document.getElementById('motion-toggle');
 
+  // Preserve legacy /#wallpapers redirect (on load and on hashchange)
+  const checkWallpaperHash = () => {
+    if (
+      (window.location.pathname === '/' || window.location.pathname === '/index.html') &&
+      window.location.hash.toLowerCase() === '#wallpapers'
+    ) {
+      window.location.replace('/wallpapers/');
+      return true;
+    }
+    return false;
+  };
+  if (checkWallpaperHash()) return;
+  window.addEventListener('hashchange', checkWallpaperHash);
+
   // Mobile navigation drawer
   if (navToggle && navMenu) {
+    const mobileMQ = window.matchMedia('(max-width: 1080px)');
+
+    const syncDrawerInert = () => {
+      const open = navMenu.classList.contains('is-open');
+      navMenu.inert = mobileMQ.matches && !open;
+    };
+
     const closeNav = () => {
       navMenu.classList.remove('is-open');
       navToggle.setAttribute('aria-expanded', 'false');
+      syncDrawerInert();
     };
+
+    syncDrawerInert();
+    mobileMQ.addEventListener('change', () => {
+      if (!mobileMQ.matches) closeNav();
+      else syncDrawerInert();
+    });
 
     navToggle.addEventListener('click', () => {
       const next = !navMenu.classList.contains('is-open');
       navMenu.classList.toggle('is-open', next);
       navToggle.setAttribute('aria-expanded', String(next));
+      syncDrawerInert();
     });
 
     navMenu.querySelectorAll('a').forEach((link) => {

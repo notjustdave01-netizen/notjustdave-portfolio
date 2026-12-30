@@ -20,6 +20,7 @@
   let query = '';
   let visibleLimit = PAGE_SIZE;
   let lastFocus = null;
+  let filterButtons = [];
 
   // Lightbox state
   let lightboxItems = [];
@@ -61,6 +62,10 @@
       return '#';
     }
   };
+
+  const prefersReduced = () =>
+    document.documentElement.dataset.reducedMotion === 'true' ||
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Modern Web Guidance: fallback light-dismiss for browsers without <dialog closedby="any">
   const attachBackdropFallback = (dlg) => {
@@ -137,6 +142,13 @@
 
   const matchesFilter = (project) => {
     if (query) {
+      // Avoid duplicate photography results across photography + photo-* sub-collections
+      if ((activeFilter === 'Featured' || activeFilter === 'All Work') && project.id.startsWith('photo-')) {
+        return false;
+      }
+      if (activeFilter === 'Photography' && project.id === 'photography') {
+        return false;
+      }
       const hay = [
         project.title,
         project.category,
@@ -161,24 +173,33 @@
     return (project.categories || [project.category]).includes(activeFilter);
   };
 
-  const renderFilters = () => {
-    if (!filtersEl) return;
-    filtersEl.replaceChildren();
-    FILTERS.forEach((name) => {
-      const btn = el('button', `filter-btn${name === activeFilter ? ' active' : ''}`, name);
+  const initFilters = () => {
+    if (!filtersEl || filterButtons.length) return;
+    filterButtons = FILTERS.map((name) => {
+      const btn = el('button', 'filter-btn', name);
       btn.type = 'button';
-      btn.setAttribute('aria-pressed', String(name === activeFilter));
+      btn.dataset.filterName = name;
       btn.addEventListener('click', () => {
         activeFilter = name;
         visibleLimit = PAGE_SIZE;
         renderPortfolio();
       });
       filtersEl.append(btn);
+      return btn;
+    });
+  };
+
+  const syncFilters = () => {
+    filterButtons.forEach((btn) => {
+      const isActive = btn.dataset.filterName === activeFilter;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', String(isActive));
     });
   };
 
   const renderPortfolio = () => {
-    renderFilters();
+    initFilters();
+    syncFilters();
     if (!gridEl) return;
 
     const filtered = projects.filter(matchesFilter);
@@ -250,7 +271,6 @@
     if (!photoShowcaseEl) return;
     const photoProject = byId.get('photography');
     const gallery = photoProject?.gallery || [];
-    // Pick 8 visually diverse highlights across beauty, fashion, bridal, studio
     const preferredIds = [
       '14Y8VJB0cyDvQPGu7ZLm7JVkON05gNzMd',
       '1T48iMCmw8tpzleFUslAp_4hnXrBXIx70',
@@ -276,7 +296,9 @@
       img.alt = frame.title;
       img.loading = 'lazy';
       btn.append(img, el('span', 'photo-tile-caption', frame.title));
-      btn.addEventListener('click', () => openLightbox(gallery, gallery.indexOf(frame) >= 0 ? gallery.indexOf(frame) : idx, btn));
+      btn.addEventListener('click', () =>
+        openLightbox(gallery, gallery.indexOf(frame) >= 0 ? gallery.indexOf(frame) : idx, btn)
+      );
       frag.append(btn);
     });
     photoShowcaseEl.replaceChildren(frag);
@@ -284,8 +306,12 @@
 
   const openProjectModal = (project) => {
     if (!dialog || !detailEl || !project) return;
-    lastFocus = document.activeElement;
+    if (lightbox?.open) lightbox.close();
+    if (!dialog.open) {
+      lastFocus = document.activeElement;
+    }
     detailEl.replaceChildren();
+    dialog.scrollTop = 0;
 
     const meta = el('div', 'detail-meta');
     (project.categories || [project.category]).forEach((cat) => {
@@ -304,14 +330,33 @@
       detailEl.append(el('p', 'detail-desc', project.description));
     }
 
-    // Embedded Drive video/doc preview
-    if (project.driveId) {
+    if (project.unavailable) {
+      const notice = el('div', 'empty-state');
+      notice.style.marginBottom = '1.25rem';
+      notice.append(
+        el(
+          'p',
+          null,
+          'Viewing copy available on request. Due to client confidentiality or archive permissions, this project is shared directly upon enquiry.'
+        )
+      );
+      const reqBtn = el('a', 'btn btn-primary', 'Request viewing copy ↗');
+      reqBtn.style.marginTop = '0.9rem';
+      reqBtn.href = `mailto:notjustdave01@gmail.com?subject=${encodeURIComponent(`Viewing copy request — ${project.title}`)}`;
+      notice.append(reqBtn);
+      detailEl.append(notice);
+    } else if (project.driveId) {
       const iframe = el('iframe', 'detail-embed');
       iframe.src = `https://drive.google.com/file/d/${encodeURIComponent(project.driveId)}/preview`;
       iframe.title = project.title;
       iframe.allow = 'autoplay; fullscreen';
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
       iframe.loading = 'lazy';
       detailEl.append(iframe);
+      if (project.previewNote) {
+        detailEl.append(el('p', 'form-note', project.previewNote));
+      }
     } else if (project.image && (!project.gallery || !project.gallery.length)) {
       const img = el('img', 'detail-hero-img');
       img.src = project.image;
@@ -337,30 +382,32 @@
       detailEl.append(gal);
     }
 
-    // Links (external URL, Drive link, or collection links)
+    // Links (skip dead Drive links when unavailable)
     const linkRow = el('div', 'detail-links');
-    if (project.url) {
-      const a = el('a', 'btn btn-primary', 'Open full file in Google Drive ↗');
+    if (project.url && !project.unavailable) {
+      const a = el('a', 'btn btn-primary', 'Open project link ↗');
       a.href = safeUrl(project.url);
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
       linkRow.append(a);
     }
-    (project.links || []).forEach((lnk) => {
-      const a = el('a', 'btn btn-secondary', `${lnk.title} ↗`);
-      a.href = safeUrl(lnk.url);
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      linkRow.append(a);
-    });
-    (project.items || []).forEach((sub) => {
-      if (!sub.url) return;
-      const a = el('a', 'btn btn-secondary', `${sub.title || 'View item'} ↗`);
-      a.href = safeUrl(sub.url);
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      linkRow.append(a);
-    });
+    if (!project.unavailable) {
+      (project.links || []).forEach((lnk) => {
+        const a = el('a', 'btn btn-secondary', `${lnk.title} ↗`);
+        a.href = safeUrl(lnk.url);
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        linkRow.append(a);
+      });
+      (project.items || []).forEach((sub) => {
+        if (!sub.url) return;
+        const a = el('a', 'btn btn-secondary', `${sub.title || 'View item'} ↗`);
+        a.href = safeUrl(sub.url);
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        linkRow.append(a);
+      });
+    }
 
     if (linkRow.childElementCount) {
       detailEl.append(linkRow);
@@ -381,10 +428,16 @@
       if (dialog?.open) dialog.close();
       return;
     }
-    const id = decodeURIComponent(hash.slice('#project='.length));
+    let id = '';
+    try {
+      id = decodeURIComponent(hash.slice('#project='.length));
+    } catch {
+      clearProjectHash();
+      if (dialog?.open) dialog.close();
+      return;
+    }
     const project = byId.get(id);
     if (!project) {
-      // Review Focus #2: ignore stale/removed/unknown project hashes without errors
       clearProjectHash();
       if (dialog?.open) dialog.close();
       return;
@@ -392,7 +445,6 @@
     openProjectModal(project);
   };
 
-  // Wire controls
   if (searchEl) {
     searchEl.addEventListener('input', (e) => {
       query = e.target.value.trim().toLowerCase();
@@ -414,10 +466,9 @@
 
   if (dialog) {
     dialog.addEventListener('close', () => {
-      // Stop embedded iframe playback on close
       detailEl?.replaceChildren();
       clearProjectHash();
-      if (lastFocus && typeof lastFocus.focus === 'function') {
+      if (lastFocus && typeof lastFocus.focus === 'function' && lastFocus.isConnected) {
         lastFocus.focus();
       }
     });
@@ -445,24 +496,31 @@
 
   if (lightbox) {
     lightbox.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowLeft') lightboxPrev?.click();
-      if (e.key === 'ArrowRight') lightboxNext?.click();
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        lightboxPrev?.click();
+      }
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        lightboxNext?.click();
+      }
     });
     lightbox.addEventListener('close', () => {
-      if (lightboxLastFocus && typeof lightboxLastFocus.focus === 'function') {
+      if (lightboxLastFocus && typeof lightboxLastFocus.focus === 'function' && lightboxLastFocus.isConnected) {
         lightboxLastFocus.focus();
       }
     });
   }
 
-  // Discipline cards & "Explore all UN & development work" jump to filtered grid
   const jumpToDiscipline = (discipline) => {
     activeFilter = discipline;
     query = '';
     if (searchEl) searchEl.value = '';
     visibleLimit = PAGE_SIZE;
     renderPortfolio();
-    document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' });
+    document.getElementById('work')?.scrollIntoView({
+      behavior: prefersReduced() ? 'auto' : 'smooth',
+    });
   };
 
   document.querySelectorAll('[data-filter]').forEach((btn) => {
@@ -475,7 +533,6 @@
 
   window.addEventListener('hashchange', handleHashRoute);
 
-  // Boot
   fetch('projects.json')
     .then((res) => {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);

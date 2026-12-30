@@ -157,6 +157,23 @@ def test_assets_and_highres_photography():
     assert highres_count >= 15, f"Expected >=15 high-res photography frames, got {highres_count}"
 
 
+def test_no_blank_video_thumbnails():
+    projects = load_projects()
+    for p in projects:
+        img = p.get("image") or ""
+        if img.startswith("assets/thumbs/vid-"):
+            size = (SITE / img).stat().st_size
+            assert size >= 16000, f"Blank/low-detail video thumbnail ({size} B) on {p['id']}: {img}"
+
+
+def test_unavailable_and_preview_note_preserved():
+    projects = load_projects()
+    by_id = {p["id"]: p for p in projects}
+    assert by_id["msi"].get("unavailable") is True, "msi.unavailable not preserved"
+    assert by_id["iom-education"].get("unavailable") is True, "iom-education.unavailable not preserved"
+    assert by_id["1Q14SWp7pJ8BIR_pgG_ioAlB1oEEnFV-J"].get("previewNote"), "UNFPA previewNote not preserved"
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_") and callable(v)]
     failed = 0
