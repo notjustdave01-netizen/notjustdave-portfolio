@@ -5,6 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NotJustDave — Multimedia Specialist | Videography, Film, Motion, Design &amp; Photography</title>
   <meta name="description" content="David Olabode Oluwatimilehin (NotJustDave) — Abuja-based Multimedia Specialist partnering with international clients across videography, film direction, motion & 3D, brand design, photography, and AI-enhanced production.">
+  <link rel="canonical" href="https://notjustdave.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://notjustdave.netlify.app/">
+  <meta property="og:title" content="NotJustDave — Multimedia Specialist | Film, Motion, Design & Stills">
+  <meta property="og:description" content="David Olabode Oluwatimilehin — partnering with international agencies, global development organizations, and brands across videography, film, motion & 3D, brand design, photography, and AI-enhanced production.">
+  <meta property="og:image" content="https://notjustdave.netlify.app/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NotJustDave — Multimedia Specialist | Film, Motion, Design & Stills">
+  <meta name="twitter:description" content="Videography, Film & Direction, Motion & 3D, Brand Design, Photography & AI-Enhanced Production — Abuja / Worldwide.">
+  <meta name="twitter:image" content="https://notjustdave.netlify.app/assets/og-card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "David Olabode Oluwatimilehin",
+    "alternateName": "NotJustDave",
+    "url": "https://notjustdave.netlify.app/",
+    "image": "https://notjustdave.netlify.app/assets/portrait-bvydjiyy.jpg",
+    "jobTitle": "Multimedia Specialist",
+    "description": "Independent multimedia specialist partnering with international clients across videography, film direction, motion & 3D, brand & graphic design, photography, and AI-enhanced production.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Abuja",
+      "addressCountry": "NG"
+    },
+    "email": "mailto:notjustdave01@gmail.com",
+    "telephone": "+2347039141502",
+    "knowsAbout": ["Videography", "Film Direction", "Motion Graphics", "3D Design", "Brand & Graphic Design", "Photography", "AI-Enhanced Video Production"]
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="assets/njd-favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,6 +70,10 @@
         <a href="#impact">Global Impact</a>
         <a href="#about">About</a>
         <a href="/wallpapers/">Wallpapers</a>
+        <button class="cmd-trigger" id="cmd-trigger" type="button" aria-label="Quick search and jump (Command K)">
+          <span>Jump</span>
+          <kbd class="cmd-kbd">⌘K</kbd>
+        </button>
         <a class="nav-cta" href="#contact">Start a Project ↗</a>
       </nav>
     </div>
@@ -369,7 +405,7 @@
     </section>
 
     <!-- 06 / Contact -->
-    <section class="section" id="contact" aria-labelledby="contact-heading">
+    <section class="section" id="contact" data-reveal aria-labelledby="contact-heading">
       <div class="container">
         <div class="contact-layout">
           <div>
@@ -385,42 +421,95 @@
                 <span>Abuja, Nigeria · WAT (UTC+1)</span>
               </div>
             </div>
+
+            <!-- Live Time-Zone Overlap Widget -->
+            <div class="tz-card" id="tz-card" aria-live="polite">
+              <div class="tz-top">
+                <span class="tz-status">
+                  <span class="tz-dot" id="tz-dot" aria-hidden="true"></span>
+                  <span id="tz-status-text">Abuja studio · WAT (UTC+1)</span>
+                </span>
+                <span class="tz-clock" id="tz-clock">--:-- WAT</span>
+              </div>
+              <p class="tz-overlap" id="tz-overlap">Checking working-hours overlap with your time zone…</p>
+            </div>
           </div>
 
-          <form class="contact-form" name="contact" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="company-website">
-            <input type="hidden" name="form-name" value="contact">
-            <p hidden>
-              <label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label>
-            </p>
-            <div class="form-row">
-              <label class="field">
-                Your name
-                <input name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Jane Doe">
-              </label>
-              <label class="field">
-                Email address
-                <input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="jane@organization.org">
-              </label>
+          <div>
+            <!-- Interactive Project Brief Builder -->
+            <div class="brief-builder" id="brief-builder" aria-label="Quick project brief builder">
+              <div class="brief-head">
+                <h3>Quick Brief Builder</h3>
+                <span>Optional — tap to pre-fill your enquiry</span>
+              </div>
+              <div>
+                <span class="brief-group-label">Disciplines needed</span>
+                <div class="chip-row" data-brief-group="disciplines" data-multi="true">
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Videography">Videography</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Film & Direction">Film &amp; Direction</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Motion & 3D">Motion &amp; 3D</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Brand & Graphic Design">Brand &amp; Design</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Photography">Photography</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="AI-Enhanced Production">AI-Enhanced Production</button>
+                </div>
+              </div>
+              <div>
+                <span class="brief-group-label">Collaboration mode</span>
+                <div class="chip-row" data-brief-group="mode">
+                  <button class="chip-btn" type="button" aria-pressed="true" data-value="Remote (Worldwide)">Remote Worldwide</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="On-Location (Nigeria / West Africa)">On-Location</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Hybrid">Hybrid</button>
+                </div>
+              </div>
+              <div>
+                <span class="brief-group-label">Target timeline</span>
+                <div class="chip-row" data-brief-group="timeline">
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Urgent (1–2 weeks)">Urgent (1–2 wks)</button>
+                  <button class="chip-btn" type="button" aria-pressed="true" data-value="Standard (3–6 weeks)">Standard (3–6 wks)</button>
+                  <button class="chip-btn" type="button" aria-pressed="false" data-value="Flexible / Retainer">Flexible / Retainer</button>
+                </div>
+              </div>
+              <div class="brief-actions">
+                <span class="brief-hint" id="brief-status">Select disciplines above to build a structured brief.</span>
+                <button class="btn btn-secondary" id="apply-brief" type="button">Pre-fill enquiry ↓</button>
+              </div>
             </div>
-            <label class="field">
-              Primary discipline needed
-              <select name="project_type">
-                <option value="Multi-Discipline / Campaign">Multi-Discipline / Full Campaign</option>
-                <option value="Videography">Videography (Events, Corporate, Field)</option>
-                <option value="Film & Direction">Film &amp; Direction (Documentary, Brand Film)</option>
-                <option value="Motion & 3D">Motion Graphics &amp; 3D</option>
-                <option value="Brand & Graphic Design">Brand &amp; Graphic Design</option>
-                <option value="Photography">Photography</option>
-                <option value="AI-Enhanced Production">AI-Enhanced Video / Visual Production</option>
-              </select>
-            </label>
-            <label class="field">
-              Tell me about your project &amp; timeline
-              <textarea name="message" rows="5" required maxlength="6000" placeholder="Share your goals, deliverables, location/remote needs, and target dates…"></textarea>
-            </label>
-            <button class="btn btn-primary" type="submit">Send enquiry ↗</button>
-            <p class="form-note">Your details are only used to respond to your enquiry.</p>
-          </form>
+
+            <form class="contact-form" id="contact-form" name="contact" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="company-website">
+              <input type="hidden" name="form-name" value="contact">
+              <p hidden>
+                <label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label>
+              </p>
+              <div class="form-row">
+                <label class="field">
+                  Your name
+                  <input name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Jane Doe">
+                </label>
+                <label class="field">
+                  Email address
+                  <input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="jane@organization.org">
+                </label>
+              </div>
+              <label class="field">
+                Primary discipline needed
+                <select name="project_type" id="project-type-select">
+                  <option value="Multi-Discipline / Campaign">Multi-Discipline / Full Campaign</option>
+                  <option value="Videography">Videography (Events, Corporate, Field)</option>
+                  <option value="Film & Direction">Film &amp; Direction (Documentary, Brand Film)</option>
+                  <option value="Motion & 3D">Motion Graphics &amp; 3D</option>
+                  <option value="Brand & Graphic Design">Brand &amp; Graphic Design</option>
+                  <option value="Photography">Photography</option>
+                  <option value="AI-Enhanced Production">AI-Enhanced Video / Visual Production</option>
+                </select>
+              </label>
+              <label class="field">
+                Tell me about your project &amp; timeline
+                <textarea name="message" id="contact-message" rows="5" required maxlength="6000" placeholder="Share your goals, deliverables, location/remote needs, and target dates…"></textarea>
+              </label>
+              <button class="btn btn-primary" type="submit">Send enquiry ↗</button>
+              <p class="form-note">Your details are only used to respond to your enquiry.</p>
+            </form>
+          </div>
         </div>
       </div>
     </section>
@@ -473,6 +562,19 @@
           <button id="lightbox-next" class="dialog-close" type="button" aria-label="Next photograph">Next →</button>
         </div>
       </div>
+    </div>
+  </dialog>
+
+  <!-- ⌘K Quick-Jump Command Palette -->
+  <dialog id="cmd-dialog" class="cmd-dialog" closedby="any" aria-label="Quick search and navigation">
+    <div class="cmd-search-bar">
+      <input id="cmd-input" type="search" placeholder="Jump to a project, discipline, client, or action…" autocomplete="off" aria-label="Search projects and commands">
+      <button id="close-cmd" class="dialog-close" type="button" aria-label="Close quick jump">Esc</button>
+    </div>
+    <div id="cmd-results" class="cmd-results" role="listbox" aria-label="Quick jump results"></div>
+    <div class="cmd-footer">
+      <span>↑↓ Navigate · ↵ Open · Esc Close</span>
+      <span>NotJustDave Studio</span>
     </div>
   </dialog>
 </body>

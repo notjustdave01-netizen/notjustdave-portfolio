@@ -531,6 +531,138 @@
     allImpactBtn.addEventListener('click', () => jumpToDiscipline('UN & Development'));
   }
 
+  // ⌘K / "/" Quick-Jump Command Palette
+  const cmdDialog = document.getElementById('cmd-dialog');
+  const cmdTrigger = document.getElementById('cmd-trigger');
+  const cmdInput = document.getElementById('cmd-input');
+  const cmdResults = document.getElementById('cmd-results');
+  const closeCmdBtn = document.getElementById('close-cmd');
+  attachBackdropFallback(cmdDialog);
+
+  let cmdIndex = 0;
+  let cmdEntries = [];
+
+  const getCommandItems = (term) => {
+    const q = term.trim().toLowerCase();
+    const baseActions = [
+      { label: 'Filter: Videography', sub: 'Discipline', run: () => jumpToDiscipline('Videography') },
+      { label: 'Filter: Film & Direction', sub: 'Discipline', run: () => jumpToDiscipline('Film & Direction') },
+      { label: 'Filter: Motion & 3D', sub: 'Discipline', run: () => jumpToDiscipline('Motion & 3D') },
+      { label: 'Filter: Brand & Design', sub: 'Discipline', run: () => jumpToDiscipline('Brand & Design') },
+      { label: 'Filter: Photography', sub: 'Discipline', run: () => jumpToDiscipline('Photography') },
+      { label: 'Filter: UN & Development', sub: 'Discipline', run: () => jumpToDiscipline('UN & Development') },
+      { label: 'Start a Project / Quick Brief Builder', sub: 'Section', run: () => { window.location.hash = '#contact'; } },
+      { label: 'Open Free Designer Wallpapers', sub: 'Page', run: () => { window.location.href = '/wallpapers/'; } },
+      {
+        label: 'Copy email: notjustdave01@gmail.com',
+        sub: 'Action',
+        run: () => { navigator.clipboard?.writeText('notjustdave01@gmail.com').catch(() => {}); },
+      },
+    ];
+
+    const projectItems = projects
+      .filter((p) => !p.id.startsWith('photo-'))
+      .map((p) => ({
+        label: p.title,
+        sub: p.category,
+        hay: `${p.title} ${p.category} ${(p.categories || []).join(' ')} ${p.agency || ''} ${p.format || ''}`.toLowerCase(),
+        run: () => { window.location.hash = `#project=${encodeURIComponent(p.id)}`; },
+      }));
+
+    if (!q) {
+      return [...baseActions.slice(0, 6), ...projectItems.slice(0, 6), ...baseActions.slice(6)];
+    }
+
+    const matchedActions = baseActions.filter((a) => `${a.label} ${a.sub}`.toLowerCase().includes(q));
+    const matchedProjects = projectItems.filter((p) => p.hay.includes(q)).slice(0, 12);
+    return [...matchedProjects, ...matchedActions];
+  };
+
+  const renderCmdResults = () => {
+    if (!cmdResults) return;
+    cmdEntries = getCommandItems(cmdInput ? cmdInput.value : '');
+    cmdIndex = Math.min(cmdIndex, Math.max(0, cmdEntries.length - 1));
+    cmdResults.replaceChildren();
+
+    if (!cmdEntries.length) {
+      cmdResults.append(el('div', 'empty-state', 'No matching projects or actions.'));
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    cmdEntries.forEach((item, i) => {
+      const btn = el('button', `cmd-item${i === cmdIndex ? ' is-selected' : ''}`);
+      btn.type = 'button';
+      btn.role = 'option';
+      btn.setAttribute('aria-selected', String(i === cmdIndex));
+      btn.append(el('span', null, item.label), el('span', 'cmd-item-sub', item.sub));
+      btn.addEventListener('click', () => {
+        cmdDialog?.close();
+        item.run();
+      });
+      frag.append(btn);
+    });
+    cmdResults.append(frag);
+  };
+
+  const openCmdPalette = () => {
+    if (!cmdDialog) return;
+    cmdIndex = 0;
+    if (cmdInput) cmdInput.value = '';
+    renderCmdResults();
+    if (!cmdDialog.open) cmdDialog.showModal();
+    cmdInput?.focus();
+  };
+
+  if (cmdTrigger) cmdTrigger.addEventListener('click', openCmdPalette);
+  if (closeCmdBtn && cmdDialog) closeCmdBtn.addEventListener('click', () => cmdDialog.close());
+
+  if (cmdInput) {
+    cmdInput.addEventListener('input', () => {
+      cmdIndex = 0;
+      renderCmdResults();
+    });
+    cmdInput.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (cmdEntries.length) {
+          cmdIndex = (cmdIndex + 1) % cmdEntries.length;
+          renderCmdResults();
+        }
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (cmdEntries.length) {
+          cmdIndex = (cmdIndex - 1 + cmdEntries.length) % cmdEntries.length;
+          renderCmdResults();
+        }
+      } else if (e.key === 'Enter' && cmdEntries[cmdIndex]) {
+        e.preventDefault();
+        const chosen = cmdEntries[cmdIndex];
+        cmdDialog?.close();
+        chosen.run();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (cmdDialog?.open) cmdDialog.close();
+      else openCmdPalette();
+      return;
+    }
+    if (
+      e.key === '/' &&
+      !cmdDialog?.open &&
+      !dialog?.open &&
+      !lightbox?.open &&
+      !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)
+    ) {
+      e.preventDefault();
+      openCmdPalette();
+    }
+  });
+
   window.addEventListener('hashchange', handleHashRoute);
 
   fetch('projects.json')

@@ -155,6 +155,38 @@ def run_checks():
             page.wait_for_timeout(150)
             assert not page.evaluate("document.getElementById('lightbox-dialog').open"), "Lightbox did not close on Escape"
 
+            # Live Time-Zone Overlap Widget check
+            tz_clock = page.locator("#tz-clock").inner_text()
+            tz_overlap = page.locator("#tz-overlap").inner_text()
+            assert "WAT" in tz_clock, f"Time-zone clock missing WAT: {tz_clock}"
+            assert len(tz_overlap) > 15, f"Time-zone overlap text missing: {tz_overlap}"
+
+            # Interactive Brief Builder check
+            page.locator('#brief-builder button[data-value="Videography"]').click()
+            page.locator('#brief-builder button[data-value="AI-Enhanced Production"]').click()
+            page.locator("#apply-brief").click()
+            msg_val = page.locator("#contact-message").input_value()
+            assert "Videography" in msg_val and "AI-Enhanced Production" in msg_val, f"Brief builder failed: {msg_val}"
+
+            # ⌘K Quick-Jump Command Palette check
+            page.locator("#cmd-trigger").click()
+            page.wait_for_selector("#cmd-dialog[open]")
+            page.locator("#cmd-input").fill("UNICEF")
+            page.wait_for_timeout(100)
+            page.keyboard.press("Enter")
+            page.wait_for_selector("#project-dialog[open]")
+            assert "unicef" in page.locator("#project-title").inner_text().lower()
+            page.keyboard.press("Escape")
+            page.wait_for_timeout(150)
+
+            # SEO & OpenGraph metadata + static files check
+            og_img = page.locator('meta[property="og:image"]').get_attribute("content")
+            assert og_img and "og-card.png" in og_img, f"Missing og:image: {og_img}"
+            assert page.locator('script[type="application/ld+json"]').count() == 1
+            for static_path in ["/assets/og-card.png", "/robots.txt", "/sitemap.xml"]:
+                r = page.request.get(base + static_path)
+                assert r.status == 200, f"{static_path} returned {r.status}"
+
             # Legacy /#wallpapers redirect (Important #6)
             page.goto(base + "/#wallpapers")
             page.wait_for_url("**/wallpapers/", timeout=5000)
