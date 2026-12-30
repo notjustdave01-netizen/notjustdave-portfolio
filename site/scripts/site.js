@@ -266,4 +266,169 @@
       }
     });
   }
+
+  // Custom Pen Tool Cursor + Interactive Living Cards (desktop fine-pointer only, respects reduced motion)
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+  const initPenCursorAndCards = () => {
+    if (!finePointer.matches) return;
+
+    // 1. Custom Pen Tool SVG cursor + trailing anchor ring
+    const cursorEl = document.createElement('div');
+    cursorEl.className = 'pen-cursor';
+    cursorEl.setAttribute('aria-hidden', 'true');
+    cursorEl.innerHTML =
+      '<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+      '<path d="M4.2 4.2L14.5 27.6L18.1 19.2L26.5 15.6L4.2 4.2Z" fill="#f4f1ea" stroke="#0b0c0f" stroke-width="1.6" stroke-linejoin="round"/>' +
+      '<path d="M4.2 4.2L16.2 16.2" stroke="#0b0c0f" stroke-width="1.6" stroke-linecap="round"/>' +
+      '<circle cx="16.4" cy="16.4" r="2.2" fill="#4d9cff" stroke="#0b0c0f" stroke-width="1.2"/>' +
+      '<circle cx="4.2" cy="4.2" r="2" fill="#4d9cff"/>' +
+      '</svg>';
+
+    const ringEl = document.createElement('div');
+    ringEl.className = 'pen-cursor-ring';
+    ringEl.setAttribute('aria-hidden', 'true');
+
+    document.body.append(ringEl, cursorEl);
+
+    let mx = -100;
+    let my = -100;
+    let rx = -100;
+    let ry = -100;
+    let cursorVisible = false;
+    let rafId = null;
+
+    const syncCursorEnabled = () => {
+      const enabled = finePointer.matches && !prefersReduced();
+      root.classList.toggle('has-pen-cursor', enabled);
+      if (!enabled) {
+        cursorEl.classList.remove('is-visible');
+        ringEl.classList.remove('is-visible');
+      }
+    };
+    syncCursorEnabled();
+
+    if (motionToggle) {
+      motionToggle.addEventListener('click', () => {
+        requestAnimationFrame(syncCursorEnabled);
+      });
+    }
+
+    const animateRing = () => {
+      rx += (mx - rx) * 0.2;
+      ry += (my - ry) * 0.2;
+      ringEl.style.transform = `translate3d(${rx.toFixed(1)}px, ${ry.toFixed(1)}px, 0)`;
+      if (Math.abs(mx - rx) > 0.2 || Math.abs(my - ry) > 0.2) {
+        rafId = requestAnimationFrame(animateRing);
+      } else {
+        rafId = null;
+      }
+    };
+
+    const INTERACTIVE_SEL =
+      'a, button, [role="button"], .project-card, .discipline-card, .photo-tile, .mosaic-tile, .wallpaper-card';
+    const NATIVE_SEL = 'input, textarea, select, iframe';
+
+    document.addEventListener(
+      'pointermove',
+      (e) => {
+        if (e.pointerType !== 'mouse' || prefersReduced()) return;
+        mx = e.clientX;
+        my = e.clientY;
+        cursorEl.style.transform = `translate3d(${mx}px, ${my}px, 0)`;
+        if (!cursorVisible) {
+          cursorVisible = true;
+          rx = mx;
+          ry = my;
+          cursorEl.classList.add('is-visible');
+          ringEl.classList.add('is-visible');
+        }
+        if (!rafId) rafId = requestAnimationFrame(animateRing);
+
+        const target = e.target;
+        const onNative = Boolean(target && target.closest && target.closest(NATIVE_SEL));
+        cursorEl.classList.toggle('is-hidden', onNative);
+        ringEl.classList.toggle('is-hidden', onNative);
+
+        const onInteractive = !onNative && Boolean(target && target.closest && target.closest(INTERACTIVE_SEL));
+        cursorEl.classList.toggle('is-hover', onInteractive);
+        ringEl.classList.toggle('is-hover', onInteractive);
+      },
+      { passive: true }
+    );
+
+    document.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse' || prefersReduced()) return;
+      cursorEl.classList.add('is-down');
+      ringEl.classList.add('is-down');
+    });
+
+    document.addEventListener('pointerup', () => {
+      cursorEl.classList.remove('is-down');
+      ringEl.classList.remove('is-down');
+    });
+
+    document.addEventListener('mouseleave', () => {
+      cursorEl.classList.remove('is-visible');
+      ringEl.classList.remove('is-visible');
+      cursorVisible = false;
+    });
+
+    // 2. Living Cards: pointer-tracking spotlight sheen + subtle 3D tilt (delegated)
+    const CARD_SEL =
+      '.discipline-card, .project-card, .mosaic-tile, .photo-tile, .process-card, .wallpaper-card';
+    let activeCard = null;
+
+    const resetCard = (card) => {
+      if (!card) return;
+      card.classList.remove('is-tilting');
+      card.style.removeProperty('--rx');
+      card.style.removeProperty('--ry');
+    };
+
+    document.addEventListener(
+      'pointermove',
+      (e) => {
+        if (e.pointerType !== 'mouse' || prefersReduced()) {
+          if (activeCard) {
+            resetCard(activeCard);
+            activeCard = null;
+          }
+          return;
+        }
+        const card = e.target && e.target.closest ? e.target.closest(CARD_SEL) : null;
+        if (activeCard && activeCard !== card) {
+          resetCard(activeCard);
+        }
+        activeCard = card;
+        if (!card) return;
+
+        const rect = card.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const px = x / rect.width;
+        const py = y / rect.height;
+
+        const tiltY = (px - 0.5) * 7.5; // max ±3.75 deg
+        const tiltX = (0.5 - py) * 7.5;
+
+        card.style.setProperty('--mx', `${x.toFixed(1)}px`);
+        card.style.setProperty('--my', `${y.toFixed(1)}px`);
+        card.style.setProperty('--rx', `${tiltX.toFixed(2)}deg`);
+        card.style.setProperty('--ry', `${tiltY.toFixed(2)}deg`);
+        card.classList.add('is-tilting');
+      },
+      { passive: true }
+    );
+
+    document.addEventListener('mouseleave', () => {
+      if (activeCard) {
+        resetCard(activeCard);
+        activeCard = null;
+      }
+    });
+  };
+
+  initPenCursorAndCards();
 })();

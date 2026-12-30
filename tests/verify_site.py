@@ -196,6 +196,21 @@ def run_checks():
                 r = page.request.get(base + static_path)
                 assert r.status == 200, f"{static_path} returned {r.status}"
 
+            # Pen Tool cursor + Living Cards tilt/spotlight check
+            assert page.locator(".pen-cursor").count() == 1, "Pen Tool cursor not mounted"
+            first_disc = page.locator("#disciplines .discipline-card").first
+            first_disc.scroll_into_view_if_needed()
+            box = first_disc.bounding_box()
+            page.mouse.move(box["x"] + box["width"] * 0.7, box["y"] + box["height"] * 0.3)
+            page.wait_for_timeout(120)
+            assert page.evaluate("document.querySelector('.pen-cursor').classList.contains('is-visible')"), "Pen cursor not visible on mousemove"
+            assert page.evaluate("document.querySelector('#disciplines .discipline-card').classList.contains('is-tilting')"), "Living card did not tilt on hover"
+            # Reduce motion toggle cleanly disables custom pen cursor
+            page.locator("#motion-toggle").click()
+            page.wait_for_timeout(80)
+            assert not page.evaluate("document.documentElement.classList.contains('has-pen-cursor')"), "Reduce motion did not disable pen cursor"
+            page.locator("#motion-toggle").click()
+
             # Legacy /#wallpapers redirect (Important #6)
             page.goto(base + "/#wallpapers")
             page.wait_for_url("**/wallpapers/", timeout=5000)
