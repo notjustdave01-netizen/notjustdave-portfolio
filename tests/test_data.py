@@ -12,6 +12,7 @@ VALID_CATEGORIES = {
     "Motion & 3D",
     "Brand & Design",
     "Photography",
+    "Web & App Dev",
     "UN & Development",
 }
 
@@ -115,7 +116,7 @@ def test_categories_schema_and_multidiscipline_tagging():
 def test_balanced_featured_mix():
     projects = load_projects()
     featured = [p for p in projects if p.get("featured")]
-    assert len(featured) == 12, f"Expected 12 featured projects, got {len(featured)}"
+    assert len(featured) == 14, f"Expected 14 featured projects, got {len(featured)}"
     counts = {c: 0 for c in VALID_CATEGORIES}
     for p in featured:
         counts[p["category"]] += 1

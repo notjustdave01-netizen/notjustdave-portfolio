@@ -288,15 +288,18 @@ def build_html(base: str) -> str:
       <span class="meta-tag">01 / Disciplines &amp; Skill Set</span>
     </div>
     <div style="position:relative;z-index:1;">
-      <h2>Six capabilities. <em>One coherent vision.</em></h2>
-      <p class="lead">End-to-end visual production from a single multidisciplinary specialist—combining craft with modern AI production tools.</p>
+      <h2>Seven capabilities. <em>One coherent vision.</em></h2>
+      <p class="lead">End-to-end visual and digital production from a single multidisciplinary specialist—combining craft with modern AI production tools.</p>
       <div class="grid-6">
-        <div class="card"><span class="card-num">01 · ON-LOCATION</span><h3>Videography</h3><p>Event coverage, corporate &amp; commercial shoots, executive interviews, field outreach capture, and fast-turnaround recaps.</p></div>
+        <div class="card"><span class="card-num">01 · ON-LOCATION</span><h3>Videography</h3><p>Event coverage, corporate &amp; commercial shoots, executive interviews, field capture, and fast-turnaround recaps.</p></div>
         <div class="card"><span class="card-num">02 · NARRATIVE</span><h3>Film &amp; Direction</h3><p>Story-driven documentaries, behaviour-change campaigns, and institutional films directed from treatment through colour.</p></div>
         <div class="card"><span class="card-num">03 · 2D / 3D</span><h3>Motion &amp; 3D</h3><p>Title sequences, brand animations, campaign explainers, and 3D spatial visuals in After Effects, Blender &amp; Cinema 4D.</p></div>
-        <div class="card"><span class="card-num">04 · IDENTITY</span><h3>Brand &amp; Graphic Design</h3><p>Visual identities, campaign systems, editorial print, packaging concepts, music art direction, and social media visuals.</p></div>
+        <div class="card"><span class="card-num">04 · IDENTITY</span><h3>Brand &amp; Graphic Design</h3><p>Visual identities, campaign systems, editorial print, packaging concepts, music art direction, and social visuals.</p></div>
         <div class="card"><span class="card-num">05 · STILLS</span><h3>Photography</h3><p>Editorial, beauty, fashion, bridal, and studio portraiture with intentional lighting and colour retouching.</p></div>
-        <div class="card ai"><span class="card-num">06 · MODERN EDGE</span><h3>AI-Enhanced Production</h3><p>Integrating AI video and image tools (Runway, Midjourney, Adobe Firefly, ElevenLabs) into video production, motion, and graphic design.</p></div>
+        <div class="card"><span class="card-num">06 · DIGITAL</span><h3>Web &amp; App Development</h3><p>Responsive websites, interactive web applications (incl. Waka Abuja), landing pages, and custom digital builds.</p></div>
+        <div class="card ai" style="grid-column: 1 / -1; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:14px 22px;">
+          <div><span class="card-num" style="margin-bottom:4px;">07 · MODERN PRODUCTION EDGE</span><h3 style="margin-bottom:2px;">AI-Enhanced Production</h3><p>Integrating AI video and image tools (Runway, Midjourney, Adobe Firefly, ElevenLabs) into video production, motion, and design.</p></div>
+        </div>
       </div>
     </div>
     <div class="foot-bar">

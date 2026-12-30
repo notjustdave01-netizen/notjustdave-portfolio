@@ -192,6 +192,40 @@
     }
   },
   {
+    "id": "web-waka-abuja",
+    "title": "Waka Abuja — Route Planner & Fare Comparison App",
+    "category": "Web & App Dev",
+    "categories": [
+      "Web & App Dev"
+    ],
+    "format": "Web Application",
+    "description": "A city transit web app built for Abuja commuters to plan routes, compare ride fares, and save regular trips.",
+    "featured": true,
+    "featuredOrder": 3,
+    "priorityGroup": 1,
+    "image": "assets/thumbs/web-waka-abuja.jpg",
+    "url": "https://waka-abuja.netlify.app/",
+    "links": [
+      {
+        "title": "Open Live Web App",
+        "url": "https://waka-abuja.netlify.app/"
+      },
+      {
+        "title": "View GitHub Repository",
+        "url": "https://github.com/notjustdave01-netizen/waka-abuja"
+      }
+    ],
+    "caseStudy": {
+      "client": "Independent Product (Abuja)",
+      "role": "Product Designer & Web Developer",
+      "deliverables": "Interactive web application · Route & fare comparison UI · Responsive mobile-first build",
+      "challenge": "Navigating transport routes and comparing ride fares across Abuja is fragmented and unpredictable for everyday commuters and visitors.",
+      "approach": "Designed and built a fast, mobile-first web app with intuitive route lookup, transparent fare comparisons, and saved frequent trips.",
+      "outcome": "Shipped a live, publicly accessible Abuja transit web application deployed on Netlify."
+    },
+    "coverNumber": "W1"
+  },
+  {
     "id": "1IsrTeKP4s1uTFuwaOLd-5mSgM_Sib5Pl",
     "title": "TETFAIR — The showcase recap",
     "category": "Videography",
@@ -202,7 +236,7 @@
     "description": "Highlights from the TETFAIR showcase.",
     "agency": "TETFAIR",
     "featured": true,
-    "featuredOrder": 3,
+    "featuredOrder": 4,
     "priorityGroup": 1,
     "image": "assets/thumbs/vid-1IsrTeKP4s1uTFuwaOLd-5mSgM_Sib5Pl.jpg",
     "driveId": "1IsrTeKP4s1uTFuwaOLd-5mSgM_Sib5Pl",
@@ -221,7 +255,7 @@
     "description": "Close-up beauty, floral, and monochrome editorial portraits crafted with sculptural studio lighting.",
     "image": "assets/thumbs/photo-1fAfCiZmi-VQUaDleAWVwNTuFy1QCHNdy.jpg",
     "featured": true,
-    "featuredOrder": 4,
+    "featuredOrder": 5,
     "priorityGroup": 1,
     "gallery": [
       {
@@ -268,7 +302,7 @@
     "description": "Motion work from the 2023–2024 countdown project.",
     "agency": "9JA COUNTDOWN",
     "featured": true,
-    "featuredOrder": 5,
+    "featuredOrder": 6,
     "priorityGroup": 1,
     "image": "assets/9ja-drone-show-poster-rpiaxs5h.jpg",
     "driveId": "184QORwJ4UDn9owcwRAXoHMmFNnQtatpd",
@@ -287,7 +321,7 @@
     "description": "A two-minute film from the selected video collection.",
     "agency": "I AM NIGERIAN",
     "featured": true,
-    "featuredOrder": 6,
+    "featuredOrder": 7,
     "priorityGroup": 1,
     "image": "assets/thumbs/vid-1U8uevZIcjVn6qh7KskoejoG2TKJTeYNf.jpg",
     "driveId": "1U8uevZIcjVn6qh7KskoejoG2TKJTeYNf",
@@ -306,7 +340,7 @@
     "format": "3D / Exhibition",
     "description": "Exhibition and spatial design concepts rendered in 3D.",
     "featured": true,
-    "featuredOrder": 7,
+    "featuredOrder": 8,
     "priorityGroup": 1,
     "image": "assets/trinasolar-aerial-bp3ssrzm.png",
     "isDocument": false,
@@ -332,13 +366,35 @@
     "description": "Event highlights from the 2024 annual dinner.",
     "agency": "SID-US",
     "featured": true,
-    "featuredOrder": 8,
+    "featuredOrder": 9,
     "priorityGroup": 1,
     "image": "assets/thumbs/vid-17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t.jpg",
     "driveId": "17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t",
     "isDocument": false,
     "url": "https://drive.google.com/file/d/17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t/view",
     "coverNumber": "28"
+  },
+  {
+    "id": "web-gomerfaith",
+    "title": "Gomer Faith Ministries — Leyton, London",
+    "category": "Web & App Dev",
+    "categories": [
+      "Web & App Dev"
+    ],
+    "format": "Website Design & Development",
+    "description": "Responsive ministry website for Gomer Faith Ministries in Leyton, London — presenting community programmes, mission, and visitor information.",
+    "featured": true,
+    "featuredOrder": 10,
+    "priorityGroup": 1,
+    "image": "assets/thumbs/web-gomerfaith.jpg",
+    "url": "https://gomerfaith-ministries.netlify.app/",
+    "links": [
+      {
+        "title": "Visit Live Website",
+        "url": "https://gomerfaith-ministries.netlify.app/"
+      }
+    ],
+    "coverNumber": "W2"
   },
   {
     "id": "photo-fashion",
@@ -351,7 +407,7 @@
     "description": "Colour-driven fashion and editorial portraiture exploring styling, movement, and spatial framing.",
     "image": "assets/thumbs/photo-1fNUyl8fwlcPhZat__hh0GDpo1IYD9anA.jpg",
     "featured": true,
-    "featuredOrder": 9,
+    "featuredOrder": 11,
     "priorityGroup": 1,
     "gallery": [
       {
@@ -392,7 +448,7 @@
     "description": "Election information brought to life through motion graphics.",
     "agency": "ELECTHER",
     "featured": true,
-    "featuredOrder": 10,
+    "featuredOrder": 12,
     "priorityGroup": 1,
     "image": "assets/campaign-promises-daqpfjzy.jpg",
     "driveId": "138bPJhCy7ZQrCePsfGhny4LOfPGVTaZt",
@@ -412,7 +468,7 @@
     "description": "Facilitated co-creation of social and behaviour change communication content for UNICEF.",
     "agency": "UNICEF",
     "featured": true,
-    "featuredOrder": 11,
+    "featuredOrder": 13,
     "priorityGroup": 1,
     "logos": [
       {
@@ -436,7 +492,7 @@
     "description": "",
     "agency": "Hrda Second Semester Progamme Documentary Video",
     "featured": true,
-    "featuredOrder": 12,
+    "featuredOrder": 14,
     "priorityGroup": 1,
     "image": "assets/thumbs/vid-1-UEVXSX3m73TBA_j9K6yJRt6HcSV-wYJ.jpg",
     "driveId": "1-UEVXSX3m73TBA_j9K6yJRt6HcSV-wYJ",
@@ -1462,7 +1518,6 @@
     "description": "Timeless bridal and wedding portraits balancing natural intimacy with editorial polish.",
     "image": "assets/thumbs/photo-1T48iMCmw8tpzleFUslAp_4hnXrBXIx70.jpg",
     "featured": false,
-    "featuredOrder": null,
     "priorityGroup": 1,
     "gallery": [
       {
@@ -1509,7 +1564,6 @@
     "description": "Clean studio and outdoor portraits for artists, founders, and creative campaigns.",
     "image": "assets/thumbs/photo-1QPwVQcDhk_lDqmojm_ta9-D2dNQfH880.jpg",
     "featured": false,
-    "featuredOrder": null,
     "priorityGroup": 1,
     "gallery": [
       {
@@ -1544,6 +1598,27 @@
       }
     ],
     "coverNumber": "P4"
+  },
+  {
+    "id": "web-mouritha",
+    "title": "Mouritha Emmanuel Ibodeng — Portfolio & Ventures",
+    "category": "Web & App Dev",
+    "categories": [
+      "Web & App Dev"
+    ],
+    "format": "Website Design & Development",
+    "description": "Modern personal brand website showcasing the work, interests, and ventures of Mouritha Emmanuel Ibodeng.",
+    "featured": false,
+    "priorityGroup": 1,
+    "image": "assets/thumbs/web-mouritha.jpg",
+    "url": "https://mouritha.netlify.app/",
+    "links": [
+      {
+        "title": "Visit Live Website",
+        "url": "https://mouritha.netlify.app/"
+      }
+    ],
+    "coverNumber": "W3"
   },
   {
     "id": "1pesrAYF0cEODuo4tP1WbV7tI0z5ibBgJ",

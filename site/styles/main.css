@@ -514,8 +514,17 @@ button {
 }
 
 .discipline-card.is-ai {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
   background: linear-gradient(155deg, var(--accent-soft), var(--bg-card) 60%);
   border-color: var(--accent-border);
+}
+
+.discipline-card.is-ai > div {
+  max-width: 68ch;
 }
 
 .discipline-top {

@@ -8,11 +8,12 @@
     'Motion & 3D',
     'Brand & Design',
     'Photography',
+    'Web & App Dev',
     'UN & Development',
     'All Work',
   ];
 
-  const PAGE_SIZE = 12;
+  const PAGE_SIZE = 14;
 
   let projects = [];
   let byId = new Map();
@@ -585,6 +586,7 @@
       { label: 'Filter: Motion & 3D', sub: 'Discipline', run: () => jumpToDiscipline('Motion & 3D') },
       { label: 'Filter: Brand & Design', sub: 'Discipline', run: () => jumpToDiscipline('Brand & Design') },
       { label: 'Filter: Photography', sub: 'Discipline', run: () => jumpToDiscipline('Photography') },
+      { label: 'Filter: Web & App Development', sub: 'Discipline', run: () => jumpToDiscipline('Web & App Dev') },
       { label: 'Filter: UN & Development', sub: 'Discipline', run: () => jumpToDiscipline('UN & Development') },
       { label: 'Start a Project / Quick Brief Builder', sub: 'Section', run: () => { window.location.hash = '#contact'; } },
       { label: 'Download Capabilities Deck (PDF)', sub: 'Media Kit', run: () => { window.open('/assets/notjustdave-capabilities-deck.pdf', '_blank', 'noopener'); } },

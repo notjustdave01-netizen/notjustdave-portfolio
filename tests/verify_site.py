@@ -90,15 +90,16 @@ def run_checks():
             page.screenshot(path=str(SHOT_DIR / "desktop-hero.png"))
             page.screenshot(path=str(SHOT_DIR / "desktop-full.png"), full_page=True)
 
-            # Featured count == 12
+            # Featured count == 14 (2 per each of 7 disciplines)
             feat_count = page.locator("#portfolio .project-card").count()
-            assert feat_count == 12, f"Expected 12 featured cards, got {feat_count}"
+            assert feat_count == 14, f"Expected 14 featured cards, got {feat_count}"
 
             # Filter checks
-            for cat in ["Videography", "Film & Direction", "Motion & 3D", "Brand & Design", "Photography", "UN & Development", "All Work"]:
+            for cat in ["Videography", "Film & Direction", "Motion & 3D", "Brand & Design", "Photography", "Web & App Dev", "UN & Development", "All Work"]:
                 page.locator("#filters button", has_text=cat).click()
                 n = page.locator("#portfolio .project-card").count()
-                assert n >= 4, f"Expected >=4 cards in {cat}, got {n}"
+                min_n = 3 if cat == "Web & App Dev" else 4
+                assert n >= min_n, f"Expected >={min_n} cards in {cat}, got {n}"
 
             # Filter focus preservation (Important #2)
             v_btn = page.locator("#filters button", has_text="Videography")
