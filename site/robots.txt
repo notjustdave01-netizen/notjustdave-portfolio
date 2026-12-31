@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# Agent-legible profile & complete catalog
+# https://notjustdave.netlify.app/llms.txt
+# https://notjustdave.netlify.app/llms-full.txt
+
 Sitemap: https://notjustdave.netlify.app/sitemap.xml

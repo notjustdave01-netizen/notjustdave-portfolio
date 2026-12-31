@@ -1,0 +1,140 @@
+# NotJustDave — AI-Native Creative Direction & Agentic Production (Complete Catalog)
+
+> David Olabode Oluwatimilehin (NotJustDave) — AI-Native Creative Director & Agentic Production Specialist based in Abuja, Nigeria (WAT / UTC+1), collaborating remotely worldwide and on-location across West Africa.
+
+- **Website:** https://notjustdave.netlify.app/
+- **Concise Agent Summary:** https://notjustdave.netlify.app/llms.txt
+- **Structured JSON Catalog:** https://notjustdave.netlify.app/projects.json
+- **Capabilities Deck (PDF):** https://notjustdave.netlify.app/assets/notjustdave-capabilities-deck.pdf
+- **Direct Contact:** notjustdave01@gmail.com | +234 703 914 1502
+- **GitHub:** https://github.com/notjustdave01-netizen
+
+## Flagship Case Studies
+
+### UNFPA Nigeria — Livelihoods
+- **URL:** https://notjustdave.netlify.app/#project=1Q14SWp7pJ8BIR_pgG_ioAlB1oEEnFV-J
+- **Category:** UN & Development, Film & Direction
+- **Client:** UNFPA Nigeria
+- **Role:** Creative Director, Cinematographer & Post-Production Lead
+- **Deliverables:** Documentary film · Field interviews · Multi-channel broadcast & digital masters
+- **Challenge:** Global development teams need field-level human stories directed with editorial restraint and packaged rapidly for international donor, policy, and public channels.
+- **Approach:** Led end-to-end creative direction—from visual treatment and on-location cinematography through narrative edit and colour—structuring footage for seamless multi-format adaptation across stakeholder briefings and digital advocacy.
+- **Outcome:** Delivered a flagship institutional documentary aligned with UNFPA Nigeria’s international communications standards.
+
+### Aremmic — Visual direction
+- **URL:** https://notjustdave.netlify.app/#project=aremmic
+- **Category:** Brand & Design
+- **Client:** Aremmic
+- **Role:** AI-Native Creative & Visual Director
+- **Deliverables:** Release visual identity · Cover artwork · Event visuals · 10-piece multi-format suite
+- **Challenge:** Establish a distinct, cohesive visual world for the Sweet Communion release and live event that scales consistently across streaming, stage screens, and social campaigns.
+- **Approach:** Combined editorial photography direction, rapid visual concept exploration, and modular graphic systems to direct a unified visual language from key art to event collateral.
+- **Outcome:** Shipped a cohesive 10-asset visual direction system ready for simultaneous streaming, live-stage, and social rollout.
+
+### Waka Abuja — Route Planner & Fare Comparison App
+- **URL:** https://notjustdave.netlify.app/#project=web-waka-abuja
+- **Category:** Web & App Dev
+- **Client:** Independent Digital Product (Abuja)
+- **Role:** AI-Native Product Director & Full-Stack Web Builder
+- **Deliverables:** Interactive web application · Route & fare comparison UX · Agent-assisted responsive build
+- **Challenge:** Urban commuters and visitors in Abuja face fragmented transport routes and unpredictable fares without a fast, mobile-first planning tool.
+- **Approach:** Applied agentic product prototyping and rapid web engineering to design, iterate, and ship a lightweight, mobile-first route planner and fare comparison web app end-to-end.
+- **Outcome:** Launched a live, publicly accessible Abuja transit web app deployed continuously on Netlify and GitHub.
+
+### Spatial & exhibition design
+- **URL:** https://notjustdave.netlify.app/#project=spatial
+- **Category:** Brand & Design, Motion & 3D
+- **Client:** Spatial & Exhibition Concepts (incl. TrinaSolar)
+- **Role:** Creative Director & 3D Spatial Designer
+- **Deliverables:** 3D booth & exhibition renders · Aerial layout visualizations · Stakeholder review stills
+- **Challenge:** Physical exhibition builds carry high fabrication risk when stakeholders cannot see spatial flow, lighting, and brand presence clearly before production.
+- **Approach:** Directed photorealistic 3D architectural and exhibition concepts with rapid lighting and spatial iterations—giving decision-makers instant visual clarity before committing build budget.
+- **Outcome:** Delivered presentation-ready 3D spatial visualizations that streamline executive sign-off and guide on-site fabrication.
+
+## Complete Project Index by Discipline
+
+### UN & Development (14 items)
+- [UNFPA Nigeria — Livelihoods](https://notjustdave.netlify.app/#project=1Q14SWp7pJ8BIR_pgG_ioAlB1oEEnFV-J) — A livelihood documentary for UNFPA Nigeria.
+- [UNICEF — Co-creation & behaviour change](https://notjustdave.netlify.app/#project=unicef-co-creation) — Facilitated co-creation of social and behaviour change communication content for UNICEF.
+- [UNICEF — End FGM](https://notjustdave.netlify.app/#project=unicef-end-fgm) — A campaign collection addressing female genital mutilation through social and behaviour change communication.
+- [IOM — Programme communications](https://notjustdave.netlify.app/#project=iom) — United Nations IOM work from 2024–2025, organized in a collection of programme clusters.
+- [World Bank — ANRIN](https://notjustdave.netlify.app/#project=world-bank) — Video content for the World Bank / ANRIN project.
+- [ECOWAS–EU — Peace & security](https://notjustdave.netlify.app/#project=ecowas) — A documentary collection covering the ECOWAS–EU PSS programme, including The Gambia and The Journey So Far.
+- [MSI Reproductive Choices — Workplace campaigns](https://notjustdave.netlify.app/#project=msi) — Behaviour change campaigns addressing anti-fraud and bribery, and dignity at work.
+- [IOM & Edo State — Education programme](https://notjustdave.netlify.app/#project=iom-education) — Education programme video work listed in the previous-experience portfolio.
+- [SCIDAR — NNRISP documentary](https://notjustdave.netlify.app/#project=1ApoFkVegqy3HmQMjZhDjozk11pm50xzm) — Programme documentary work for SCIDAR NNRISP.
+- [LightEd — Sharja Award documentary](https://notjustdave.netlify.app/#project=1FWoWJZ8ETQgO5dCJUGjKZQn-EVq9ChoD) — A documentary from the LightEd project collection.
+- [The DIF approach — Systems change](https://notjustdave.netlify.app/#project=1EE9moyEXCbyDnC0lQXvrmnKheY7cjSe-) — A film exploring the impact of the DIF approach on systems change.
+- [FlexiSAF — Back2School, Back2Life](https://notjustdave.netlify.app/#project=1bdqPgdr59RW5trrJ7GMI9tnUiaESeiIG) — A documentary centred on the Back2School, Back2Life programme.
+- [AfDB Nigeria — Building commissioning](https://notjustdave.netlify.app/#project=1Rfyj6vz6xaZsgJaGL_QC7yWIDcThgenL) — Event film from the AfDB Nigeria building commissioning.
+- [SPRiNG — GESI report](https://notjustdave.netlify.app/#project=1-HsZtztSilgm6_NK7ThQj0h7MJrWocil) — Gender equality and social inclusion report video.
+
+### Brand & Design (11 items)
+- [Aremmic — Visual direction](https://notjustdave.netlify.app/#project=aremmic) — Cover artwork and event visuals for gospel artist Aremmic.
+- [Spatial & exhibition design](https://notjustdave.netlify.app/#project=spatial) — Exhibition and spatial design concepts rendered in 3D.
+- [Brand identity & packaging](https://notjustdave.netlify.app/#project=brand-design) — Brand identities, logo design, music artwork and packaging concepts. Includes Nomad, Poets on an Island, Lungo, Ose, Solution Driven and Eub-Fit. Packaging redesigns are presented as concept work.
+- [Campaigns, culture & social design](https://notjustdave.netlify.app/#project=social-design) — Event flyers, promotional graphics and social media design.
+- [ElectHER — Campaign design](https://notjustdave.netlify.app/#project=electher-design) — Infographics and campaign visuals for women’s political participation in Edo Decides 2024.
+- [Print & publication](https://notjustdave.netlify.app/#project=print) — Book covers, brochures and publication design.
+- [Social media management](https://notjustdave.netlify.app/#project=social-management) — Social media management work across development, beauty, health, aviation and finance.
+- [Access Bank — Commercial illustrations](https://notjustdave.netlify.app/#project=access-bank) — Illustration work for a television commercial.
+- [Selected logo identities](https://notjustdave.netlify.app/#project=logo-design) — Selected visual work from the original design portfolio.
+- [Adamawa Women — Spotlight](https://notjustdave.netlify.app/#project=women-spotlight) — Selected visual work from the original design portfolio.
+- [Film artwork & release campaigns](https://notjustdave.netlify.app/#project=film-artwork) — Selected visual work from the original design portfolio.
+
+### Web & App Dev (3 items)
+- [Waka Abuja — Route Planner & Fare Comparison App](https://notjustdave.netlify.app/#project=web-waka-abuja) — A city transit web app built for Abuja commuters to plan routes, compare ride fares, and save regular trips.
+- [Gomer Faith Ministries — Leyton, London](https://notjustdave.netlify.app/#project=web-gomerfaith) — Responsive ministry website for Gomer Faith Ministries in Leyton, London — presenting community programmes, mission, and visitor information.
+- [Mouritha Emmanuel Ibodeng — Portfolio & Ventures](https://notjustdave.netlify.app/#project=web-mouritha) — Modern personal brand website showcasing the work, interests, and ventures of Mouritha Emmanuel Ibodeng.
+
+### Videography (16 items)
+- [TETFAIR — The showcase recap](https://notjustdave.netlify.app/#project=1IsrTeKP4s1uTFuwaOLd-5mSgM_Sib5Pl) — Highlights from the TETFAIR showcase.
+- [SID-US — Annual dinner](https://notjustdave.netlify.app/#project=17O-GiDPLpNXyc1Vf1GPiaHKY9sUFtx-t) — Event highlights from the 2024 annual dinner.
+- [Tasty Tom — Kaduna & Kano](https://notjustdave.netlify.app/#project=11l0cltiRGkfx9jIXQVOopMZKNVrNH4ke) — Brand video work from Kaduna and Kano.
+- [Mount 8 Enterprise](https://notjustdave.netlify.app/#project=1tyPQyF3vKmxpjkYZbGVgWJNOLNTQdX9Y) — Enterprise video production.
+- [City Mart](https://notjustdave.netlify.app/#project=1AUBeRHUIMod3j0BTcA0hUbPrl9X_78kC) — Short-form brand video.
+- [Innov8 — Simulation lab](https://notjustdave.netlify.app/#project=1-1N2KlIYqX8yRvu2mLPhCJaMFqkhMgRG) — A look inside the Innov8 Simulation Lab.
+- [Additional video work](https://notjustdave.netlify.app/#project=video-collection) — More work from the original portfolio collection.
+- [Bootcamp Highlights](https://notjustdave.netlify.app/#project=1tn-jlG5aBZ2kB5O5DH-8pReTp358ZJ8p)
+- [Based Outreach — Makurdi](https://notjustdave.netlify.app/#project=1ZGI6ktPAqRhgvZGjVFVywlDGtfbI1yNc)
+- [Based Outreach — Maiduguri](https://notjustdave.netlify.app/#project=1NcLvSC7L3ZcqRdCQObygpvpVjssbpXgc)
+- [Wella Engage](https://notjustdave.netlify.app/#project=1xFpOFk6vAAQTQYUVY4lhW0z-CGFy2q90)
+- [Neutratech Abuja](https://notjustdave.netlify.app/#project=1Uym2g6HT_cUSqs_6Gu_GeQQEfkf6vxl7)
+- [Team Good Health & Well-Being (R4i 6.0 Pitch)](https://notjustdave.netlify.app/#project=18GW6rtcocOgkILNE933IcQ5mCZQKxEQv)
+- [Jesus House Chicago](https://notjustdave.netlify.app/#project=1AKr9t1nsYdCRgnJHFlTPPnyZK1y1VSKw)
+- [Innov8Tor Spotlight — Adedayo Sodiq](https://notjustdave.netlify.app/#project=1HXsnLY6VaNRZ9dynjeUaZn5D4-bWJ-O4)
+- [TETFAIR 2026 Application Summary](https://notjustdave.netlify.app/#project=1ylr60BSrytvEsMJdAW7kk762K94QtBgy)
+
+### Motion & 3D (19 items)
+- [9ja Biggest Countdown](https://notjustdave.netlify.app/#project=184QORwJ4UDn9owcwRAXoHMmFNnQtatpd) — Motion work from the 2023–2024 countdown project.
+- [ElectHER — Edo Decides 2024](https://notjustdave.netlify.app/#project=138bPJhCy7ZQrCePsfGhny4LOfPGVTaZt) — Election information brought to life through motion graphics.
+- [QShop — Reel ending](https://notjustdave.netlify.app/#project=19SDaoMU0Chor2bTE6CwYHbd6bYRqJkBT) — A motion identity for QShop reels.
+- [First Icon — Logo opener](https://notjustdave.netlify.app/#project=1kn2WueZ28FVruMwExNTdx7ZgdfpjZ1Uw) — An animated brand opener.
+- [Gender Equality — Now](https://notjustdave.netlify.app/#project=1rndHuUx6TpINqxM_9BlKkYQf5alnjyWA) — An animated communication on gender equality.
+- [Additional motion studies](https://notjustdave.netlify.app/#project=motion-collection) — More work from the original portfolio collection.
+- [Opener SFX](https://notjustdave.netlify.app/#project=1a2bNHJEu8t_fRxnSyhbOrFjYM7P8naTn)
+- [AI Animated Video for Political Campaign](https://notjustdave.netlify.app/#project=1dbOuske6tbceuPpkzOsSTQ99ODc_W09l)
+- [Service Reel](https://notjustdave.netlify.app/#project=1Wwuh8hZxDKJerSF-5n5DxeagHnqcnkfc)
+- [December 2024 Creative](https://notjustdave.netlify.app/#project=1Vt5ydWh-0I1QGWYbnuS4CCtqXe8zirvQ)
+- [Intro Motion Opener](https://notjustdave.netlify.app/#project=1zZGijB81T4zJBXVGJnuSQMtcSepDfeB9)
+- [Logo Animation](https://notjustdave.netlify.app/#project=1_80-tLJdLlO6auANg1UQYZCOpZ5rEwOJ)
+- [Fathersday](https://notjustdave.netlify.app/#project=1P4mIn43mJ18Acrga-P0d6HyggYf3jaRb)
+- [2024 countdown](https://notjustdave.netlify.app/#project=1OHTXyMUabQ8XXnWlqKUKgI72DOLM_ict)
+- [Hiking Motion Reel](https://notjustdave.netlify.app/#project=1MsZqFYIXwHS3QCUM1vRN-e2tZ02hi6Oc)
+- [Commercial Motion Ad](https://notjustdave.netlify.app/#project=1sl8q8IPtSyBqSZzK891NOUNZrrdNUxol)
+- [Feature](https://notjustdave.netlify.app/#project=1C6RSXi6OYl1rn3jGaBfKzNAFJjQpPEiF)
+- [Sellersmart](https://notjustdave.netlify.app/#project=12Ypfldtzr2XhUkkAl_8D0R2XAjNJmBEP)
+- [Nigeria 2024](https://notjustdave.netlify.app/#project=1tMv1vFKNjD8rN1wMJgVWwttfd0KM-9OG)
+
+### Film & Direction (8 items)
+- [I Am Nigerian](https://notjustdave.netlify.app/#project=1U8uevZIcjVn6qh7KskoejoG2TKJTeYNf) — A two-minute film from the selected video collection.
+- [HRDA Second Semester Programme Documentary](https://notjustdave.netlify.app/#project=1-UEVXSX3m73TBA_j9K6yJRt6HcSV-wYJ)
+- [NACETEM — G-STIC](https://notjustdave.netlify.app/#project=1Zbpn48ZEy37hz3x0jciDbhVND8yx1kAL) — A one-minute event film.
+- [Administration of Muhammadu Buhari](https://notjustdave.netlify.app/#project=1pesrAYF0cEODuo4tP1WbV7tI0z5ibBgJ)
+- [Lessons from My Daughter (Part 2 Short)](https://notjustdave.netlify.app/#project=1oi6SeE4IumwohlE2GcXRagaA-mOhu-wU)
+- [End Hunger — Campaign Promo](https://notjustdave.netlify.app/#project=11U8G-4LxRHzh1YUKOzZ_piJgjyag4Xiz)
+- [Women Pioneering Intellectual Property, Recycling & Innovation](https://notjustdave.netlify.app/#project=1CQJCb7gCrzZLnoplJofa3dXgGLCVHSWe)
+- [Women and Intellectual Property — Accelerating Innovation](https://notjustdave.netlify.app/#project=13l3JaB_qF9Thp_ZKsZ86btbtZvIPRWOf)
+
+### Photography (1 items)
+- [Portraits, fashion & people](https://notjustdave.netlify.app/#project=photography) — A collection of studio, beauty, fashion and bridal photographs.

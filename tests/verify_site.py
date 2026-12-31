@@ -188,13 +188,20 @@ def run_checks():
             page.keyboard.press("Escape")
             page.wait_for_timeout(150)
 
-            # SEO, OpenGraph metadata & static files (including Capabilities Deck PDF) check
+            # SEO, Agent-Legible Metadata (llms.txt, llms-full.txt, JSON-LD @graph) & static assets check
             og_img = page.locator('meta[property="og:image"]').get_attribute("content")
             assert og_img and "og-card.png" in og_img, f"Missing og:image: {og_img}"
-            assert page.locator('script[type="application/ld+json"]').count() == 1
-            for static_path in ["/assets/og-card.png", "/assets/notjustdave-capabilities-deck.pdf", "/robots.txt", "/sitemap.xml"]:
+            ld_raw = page.locator('script[type="application/ld+json"]').inner_text()
+            import json as _json
+            ld_obj = _json.loads(ld_raw)
+            graph_types = {n.get("@type") for n in ld_obj.get("@graph", [])}
+            assert {"Person", "ProfessionalService", "ItemList"}.issubset(graph_types), f"Incomplete JSON-LD @graph: {graph_types}"
+            for static_path in ["/llms.txt", "/llms-full.txt", "/assets/og-card.png", "/assets/notjustdave-capabilities-deck.pdf", "/robots.txt", "/sitemap.xml"]:
                 r = page.request.get(base + static_path)
                 assert r.status == 200, f"{static_path} returned {r.status}"
+                if static_path in ("/llms.txt", "/llms-full.txt"):
+                    txt = r.text().lower()
+                    assert "ai-native creative direction" in txt and "divine-creations" not in txt
 
             # Pen Tool cursor + Living Cards tilt/spotlight check
             assert page.locator(".pen-cursor").count() == 1, "Pen Tool cursor not mounted"

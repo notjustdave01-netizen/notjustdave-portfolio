@@ -258,9 +258,9 @@ def build_html(base: str) -> str:
     </div>
     <div class="cover-grid">
       <div>
-        <p class="eyebrow">Multimedia Specialist · Abuja / Worldwide</p>
-        <h1>One creative partner across <em>film, motion, design &amp; stills.</em></h1>
-        <p class="lead">David Olabode Oluwatimilehin — partnering with international agencies, global development organizations, and ambitious brands across six integrated visual disciplines.</p>
+        <p class="eyebrow">AI-Native Creative Direction &amp; Agentic Production</p>
+        <h1>AI-native direction across <em>film, motion, design &amp; digital.</em></h1>
+        <p class="lead">David Olabode Oluwatimilehin — partnering with international agencies, UN/development organizations, and ambitious brands through AI-native creative direction and agentic production pipelines.</p>
       </div>
       <div class="mosaic">
         <div class="col">

@@ -21,11 +21,11 @@
     "coverNumber": "13",
     "caseStudy": {
       "client": "UNFPA Nigeria",
-      "role": "Director, Cinematographer & Editor",
-      "deliverables": "Documentary film · Field interviews · Broadcast & web masters",
-      "challenge": "Translate a field-level livelihoods programme into a clear, human-centred documentary that resonates with both international development stakeholders and local communities.",
-      "approach": "Directed on-location field coverage and interviews with grounded visual framing, natural soundscapes, and a structured narrative edit designed for global programme reporting and advocacy.",
-      "outcome": "Delivered a polished documentary film supporting UNFPA Nigeria’s programme communications across stakeholder and public channels."
+      "role": "Creative Director, Cinematographer & Post-Production Lead",
+      "deliverables": "Documentary film · Field interviews · Multi-channel broadcast & digital masters",
+      "challenge": "Global development teams need field-level human stories directed with editorial restraint and packaged rapidly for international donor, policy, and public channels.",
+      "approach": "Led end-to-end creative direction—from visual treatment and on-location cinematography through narrative edit and colour—structuring footage for seamless multi-format adaptation across stakeholder briefings and digital advocacy.",
+      "outcome": "Delivered a flagship institutional documentary aligned with UNFPA Nigeria’s international communications standards."
     }
   },
   {
@@ -184,11 +184,11 @@
     "coverNumber": "59",
     "caseStudy": {
       "client": "Aremmic",
-      "role": "Creative & Visual Director",
-      "deliverables": "Release cover artwork · Event visuals · Multi-format promotional assets",
-      "challenge": "Build a cohesive visual world around the Sweet Communion release and live event that stands out across streaming platforms, stage visuals, and social channels.",
-      "approach": "Combined editorial photography direction, layered graphic composition, and bespoke typographic styling to create one unified visual language spanning cover art and event collateral.",
-      "outcome": "Delivered a complete 10-piece visual direction suite ready for digital distribution, event promotion, and social rollout."
+      "role": "AI-Native Creative & Visual Director",
+      "deliverables": "Release visual identity · Cover artwork · Event visuals · 10-piece multi-format suite",
+      "challenge": "Establish a distinct, cohesive visual world for the Sweet Communion release and live event that scales consistently across streaming, stage screens, and social campaigns.",
+      "approach": "Combined editorial photography direction, rapid visual concept exploration, and modular graphic systems to direct a unified visual language from key art to event collateral.",
+      "outcome": "Shipped a cohesive 10-asset visual direction system ready for simultaneous streaming, live-stage, and social rollout."
     }
   },
   {
@@ -216,12 +216,12 @@
       }
     ],
     "caseStudy": {
-      "client": "Independent Product (Abuja)",
-      "role": "Product Designer & Web Developer",
-      "deliverables": "Interactive web application · Route & fare comparison UI · Responsive mobile-first build",
-      "challenge": "Navigating transport routes and comparing ride fares across Abuja is fragmented and unpredictable for everyday commuters and visitors.",
-      "approach": "Designed and built a fast, mobile-first web app with intuitive route lookup, transparent fare comparisons, and saved frequent trips.",
-      "outcome": "Shipped a live, publicly accessible Abuja transit web application deployed on Netlify."
+      "client": "Independent Digital Product (Abuja)",
+      "role": "AI-Native Product Director & Full-Stack Web Builder",
+      "deliverables": "Interactive web application · Route & fare comparison UX · Agent-assisted responsive build",
+      "challenge": "Urban commuters and visitors in Abuja face fragmented transport routes and unpredictable fares without a fast, mobile-first planning tool.",
+      "approach": "Applied agentic product prototyping and rapid web engineering to design, iterate, and ship a lightweight, mobile-first route planner and fare comparison web app end-to-end.",
+      "outcome": "Launched a live, publicly accessible Abuja transit web app deployed continuously on Netlify and GitHub."
     },
     "coverNumber": "W1"
   },
@@ -348,11 +348,11 @@
     "coverNumber": "62",
     "caseStudy": {
       "client": "Spatial & Exhibition Concepts (incl. TrinaSolar)",
-      "role": "3D & Spatial Designer",
-      "deliverables": "3D booth & exhibition renders · Aerial layout views · Visual presentation stills",
-      "challenge": "Help brands and exhibitors visualize physical booths, visitor flow, and brand presence accurately before committing budget to physical fabrication.",
-      "approach": "Modeled architectural exhibition spaces in 3D with realistic lighting, brand signage placement, and aerial perspectives so stakeholders can review spatial layout from every angle.",
-      "outcome": "Produced presentation-ready 3D spatial concepts that accelerate client sign-off and guide on-site build teams."
+      "role": "Creative Director & 3D Spatial Designer",
+      "deliverables": "3D booth & exhibition renders · Aerial layout visualizations · Stakeholder review stills",
+      "challenge": "Physical exhibition builds carry high fabrication risk when stakeholders cannot see spatial flow, lighting, and brand presence clearly before production.",
+      "approach": "Directed photorealistic 3D architectural and exhibition concepts with rapid lighting and spatial iterations—giving decision-makers instant visual clarity before committing build budget.",
+      "outcome": "Delivered presentation-ready 3D spatial visualizations that streamline executive sign-off and guide on-site fabrication."
     }
   },
   {
